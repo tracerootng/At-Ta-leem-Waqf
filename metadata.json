@@ -1,0 +1,6 @@
+{
+  "name": "At-Ta'leem Waqf Foundation",
+  "description": "An enduring Islamic endowment dedicated to making authentic Hadith literature accessible, supporting Daurat Al-Hadeeth gatherings, and empowering students of knowledge across Northern Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Instrument Sans", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Instrument Sans", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Instrument Sans", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-waqf-green: #124B35;
+  --color-waqf-deep: #0B3122;
+  --color-waqf-emerald: #176B4D;
+  --color-waqf-gold: #C5A15B;
+  --color-waqf-gold-light: #DFC285;
+  --color-waqf-ivory: #FAF8F1;
+  --color-waqf-parchment: #F2EDE0;
+  --color-waqf-border: #D9D0B8;
+  --color-waqf-ink: #141D18;
+  --color-waqf-muted: #334139;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #FAF8F1;
+    color: #141D18;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: clip;
+    max-width: 100%;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.028em;
+    text-wrap: balance;
+  }
+
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+    -webkit-tap-highlight-color: rgba(197, 161, 91, 0.22);
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid #C5A15B;
+    outline-offset: 2px;
+  }
+}
+
+/* Clean horizontal swipe containers on mobile without ugly scrollbars */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Cross-browser sRGB institutional gradients with guaranteed solid color fallbacks */
+.bg-waqf-gradient-dark {
+  background-color: #124B35;
+  background-image: linear-gradient(135deg, #082318 0%, #124B35 54%, #176B4D 100%);
+}
+
+.bg-waqf-hero-scrim {
+  background-color: transparent;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(6, 26, 18, 0.88) 0%,
+      rgba(8, 34, 24, 0.72) 48%,
+      rgba(8, 34, 24, 0.34) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(6, 26, 18, 0.35) 0%,
+      rgba(6, 26, 18, 0.12) 55%,
+      rgba(6, 26, 18, 0.78) 100%
+    );
+}
+
+.bg-waqf-gradient-footer {
+  background-color: #0B3021;
+  background-image: linear-gradient(180deg, #104330 0%, #072017 100%);
+}
+
+.bg-waqf-gradient-portrait {
+  background-color: #124B35;
+  background-image:
+    radial-gradient(circle at 50% 34%, rgba(223, 194, 133, 0.40) 0%, rgba(23, 107, 77, 0.16) 48%, rgba(8, 32, 23, 0.68) 100%),
+    linear-gradient(135deg, #0B3223 0%, #176B4D 52%, #082117 100%);
+}
+
+.bg-waqf-gradient-gold {
+  background-color: #C5A15B;
+  background-image: linear-gradient(90deg, #C5A15B 0%, #E5C88B 100%);
+}
+
+.bg-waqf-gradient-gold:hover {
+  background-color: #D4B370;
+  background-image: linear-gradient(90deg, #D4B370 0%, #EED59F 100%);
+}
+
+.bg-waqf-gradient-btn {
+  background-color: #124B35;
+  background-image: linear-gradient(90deg, #124B35 0%, #176B4D 100%);
+}
+
+.bg-waqf-gradient-btn:hover {
+  background-color: #176B4D;
+  background-image: linear-gradient(90deg, #176B4D 0%, #1C7F5C 100%);
+}
+
+.bg-waqf-progress-bar {
+  background-color: #124B35;
+  background-image: linear-gradient(90deg, #124B35 0%, #C5A15B 100%);
+}
+
+/* Cross-browser sRGB bottom scrim for gallery photo overlay captions */
+.bg-waqf-photo-scrim {
+  background-image: linear-gradient(
+    180deg,
+    rgba(7, 29, 20, 0) 0%,
+    rgba(7, 29, 20, 0.25) 45%,
+    rgba(7, 29, 20, 0.92) 100%
+  );
+}
+
+/* Subtle eight-fold Islamic architectural lattice pattern (overlay layer only) */
+.bg-islamic-lattice-dark {
+  background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C5A15B' stroke-opacity='0.085' stroke-width='0.75'%3E%3Cpath d='M36 0L46.5 25.5L72 36L46.5 46.5L36 72L25.5 46.5L0 36L25.5 25.5Z'/%3E%3Crect x='18' y='18' width='36' height='36'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+}
+
+.bg-islamic-lattice-light {
+  background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23124B35' stroke-opacity='0.04' stroke-width='0.75'%3E%3Cpath d='M36 0L46.5 25.5L72 36L46.5 46.5L36 72L25.5 46.5L0 36L25.5 25.5Z'/%3E%3Crect x='18' y='18' width='36' height='36'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 72px 72px;
+}
+
+/* Curated institutional shadows */
+.shadow-institutional {
+  box-shadow: 0 1px 2px rgba(18, 75, 53, 0.04), 0 12px 32px -12px rgba(18, 75, 53, 0.08);
+}
+
+.shadow-institutional-lg {
+  box-shadow: 0 2px 6px rgba(11, 49, 34, 0.06), 0 24px 56px -18px rgba(11, 49, 34, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
