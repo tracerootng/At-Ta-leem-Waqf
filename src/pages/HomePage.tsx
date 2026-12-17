@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { motion, useReducedMotion } from 'motion/react';
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -15,6 +15,7 @@ import {
   PageRoute,
   PROGRAMME_PILLARS,
   STRATEGIC_TARGETS,
+  UPCOMING_EVENTS,
 } from '../data/foundationData';
 import {
   loadCaptionOverrides,
@@ -26,6 +27,7 @@ import { WaqfEmblem } from '../components/GeometricMotif';
 import { FinancialModelInfographic } from '../components/FinancialModelInfographic';
 import { ChairmanPortraitFrame } from '../components/ChairmanPortraitFrame';
 import { GalleryLightbox } from '../components/GalleryLightbox';
+import { UpcomingEventsSection } from '../components/UpcomingEventsSection';
 import {
   EDITORIAL_EASE,
   Reveal,
@@ -73,9 +75,13 @@ const HERO_SLIDE_IDS = [
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
   const prefersReduced = useReducedMotion();
   const [heroSlideIndex, setHeroSlideIndex] = useState(0);
+  const [sneakPeekIndex, setSneakPeekIndex] = useState(0);
   const [isHeroPaused, setIsHeroPaused] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [captionOverrides, setCaptionOverrides] = useState(() => loadCaptionOverrides());
+
+  const featuredEvent = UPCOMING_EVENTS[0];
+  const sneakPeekPhrases = featuredEvent?.sneakPeekPhrases ?? [];
 
   const galleryItems = useMemo(
     () => mergeGalleryWithOverrides(captionOverrides),
@@ -105,6 +111,24 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
     }, 5000);
     return () => window.clearInterval(timer);
   }, [isHeroPaused, heroSlides.length]);
+
+  useEffect(() => {
+    if (sneakPeekPhrases.length <= 1) return;
+    const timer = window.setInterval(() => {
+      setSneakPeekIndex((prev) => (prev + 1) % sneakPeekPhrases.length);
+    }, 3400);
+    return () => window.clearInterval(timer);
+  }, [sneakPeekPhrases.length]);
+
+  const handleSneakPeekClick = () => {
+    haptic.selection();
+    const target = document.getElementById('upcoming-events');
+    if (target) {
+      target.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+    } else {
+      onNavigate('/events');
+    }
+  };
 
   const handlePrevSlide = () => {
     haptic.selection();
@@ -157,16 +181,54 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           />
         </div>
 
-        {/* Simple Title + Minimal Slide Controls */}
+        {/* Simple Title + Animated Upcoming Sneak Peek + Minimal Slide Controls */}
         <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-7 pt-24 sm:pb-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-          <motion.h1
-            initial={prefersReduced ? false : { opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, ease: EDITORIAL_EASE }}
-            className="text-2xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.1] tracking-[-0.03em] text-[#FFFFFF] drop-shadow-sm"
-          >
-            At-Ta&rsquo;leem Waqf Foundation
-          </motion.h1>
+          <div className="min-w-0 space-y-3">
+            {sneakPeekPhrases.length > 0 && (
+              <button
+                type="button"
+                onClick={handleSneakPeekClick}
+                className="group relative inline-flex items-center gap-2.5 max-w-full overflow-hidden rounded-full bg-[#072017]/80 hover:bg-[#0B3021] border border-[#C5A15B]/55 px-3.5 py-1.5 text-left backdrop-blur-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#F0D594]"
+              >
+                <span className="w-2 h-2 rounded-full bg-[#F0D594] animate-pulse shrink-0" />
+                <div className="min-w-0 overflow-hidden h-5 flex items-center">
+                  <AnimatePresence mode="wait">
+                    <motion.span
+                      key={sneakPeekIndex}
+                      initial={prefersReduced ? false : { opacity: 0, y: 8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={prefersReduced ? undefined : { opacity: 0, y: -8 }}
+                      transition={{ duration: 0.28, ease: EDITORIAL_EASE }}
+                      className="block text-xs font-semibold tracking-[0.02em] text-[#FAF8F1] truncate"
+                    >
+                      {sneakPeekPhrases[sneakPeekIndex]}
+                    </motion.span>
+                  </AnimatePresence>
+                </div>
+                <ArrowRight className="w-3.5 h-3.5 text-[#F0D594] shrink-0 transition-transform group-hover:translate-x-0.5" />
+                {!prefersReduced && (
+                  <motion.span
+                    key={`progress-${sneakPeekIndex}`}
+                    initial={{ scaleX: 0 }}
+                    animate={{ scaleX: 1 }}
+                    transition={{ duration: 3.4, ease: 'linear' }}
+                    style={{ transformOrigin: '0% 50%' }}
+                    aria-hidden="true"
+                    className="pointer-events-none absolute bottom-0 left-0 right-0 h-[2px] bg-[#F0D594]/80"
+                  />
+                )}
+              </button>
+            )}
+
+            <motion.h1
+              initial={prefersReduced ? false : { opacity: 0, y: 12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, ease: EDITORIAL_EASE }}
+              className="text-2xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.1] tracking-[-0.03em] text-[#FFFFFF] drop-shadow-sm"
+            >
+              At-Ta&rsquo;leem Waqf Foundation
+            </motion.h1>
+          </div>
 
           <div className="flex items-center justify-between sm:justify-end gap-4 shrink-0">
             {/* Slide progress indicators */}
@@ -223,6 +285,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           </div>
         </div>
       </section>
+
+      {/* NEWS & UPCOMING PROGRAMMES */}
+      <UpcomingEventsSection onNavigate={onNavigate} isHomePreview />
 
       {/* SECTION 01: ABOUT THE FOUNDATION */}
       <section className="py-20 lg:py-28 bg-[#FAF8F1]">

@@ -9,6 +9,7 @@ import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { ChairmanProfilePage } from './pages/ChairmanProfilePage';
 import { ProgrammesPage } from './pages/ProgrammesPage';
+import { EventsPage } from './pages/EventsPage';
 import { GalleryPage } from './pages/GalleryPage';
 import { TransparencyPage } from './pages/TransparencyPage';
 import { ContactPage } from './pages/ContactPage';
@@ -19,6 +20,7 @@ const VALID_ROUTES: PageRoute[] = [
   '/about',
   '/chairman',
   '/programmes',
+  '/events',
   '/gallery',
   '/transparency',
   '/contact',
@@ -30,6 +32,7 @@ const ROUTE_TITLES: Record<PageRoute, string> = {
   '/about': "About Us & Governance — At-Ta'leem Waqf Foundation",
   '/chairman': "Sheikh Dr. Muhammad Kabir Umar Maru — Chairman, At-Ta'leem Waqf Foundation",
   '/programmes': "Our Programmes — At-Ta'leem Waqf Foundation",
+  '/events': "News & Upcoming Programmes — At-Ta'leem Waqf Foundation",
   '/gallery': "Photo Gallery — At-Ta'leem Waqf Foundation",
   '/transparency': "Transparency & Accountability — At-Ta'leem Waqf Foundation",
   '/contact': "Contact Secretariat — At-Ta'leem Waqf Foundation",
@@ -88,6 +91,8 @@ export default function App() {
         return <ChairmanProfilePage onNavigate={handleNavigate} />;
       case '/programmes':
         return <ProgrammesPage onNavigate={handleNavigate} />;
+      case '/events':
+        return <EventsPage onNavigate={handleNavigate} />;
       case '/gallery':
         return <GalleryPage onNavigate={handleNavigate} />;
       case '/transparency':

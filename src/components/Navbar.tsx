@@ -16,6 +16,7 @@ const NAV_ITEMS: { label: string; route: PageRoute }[] = [
   { label: 'Home', route: '/' },
   { label: 'About Us', route: '/about' },
   { label: 'Programmes', route: '/programmes' },
+  { label: 'Events', route: '/events' },
   { label: 'Gallery', route: '/gallery' },
   { label: 'Transparency', route: '/transparency' },
   { label: 'Contact', route: '/contact' },
@@ -78,7 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentRoute, onNavigate }) => {
         {/* Zone 2: Concise single-line text links with sliding motion underline */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden lg:flex items-center gap-6 text-sm font-semibold text-[#141D18] shrink-0"
+          className="hidden lg:flex items-center gap-5 text-sm font-semibold text-[#141D18] shrink-0"
         >
           {NAV_ITEMS.map((item) => {
             const isActive =

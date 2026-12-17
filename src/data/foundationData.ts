@@ -3,6 +3,7 @@ export type PageRoute =
   | '/about'
   | '/chairman'
   | '/programmes'
+  | '/events'
   | '/gallery'
   | '/transparency'
   | '/contact'
@@ -55,6 +56,49 @@ export interface CoreValue {
   englishTitle: string;
   description: string;
 }
+
+export interface UpcomingEvent {
+  id: string;
+  tag: string;
+  title: string;
+  edition?: string;
+  speaker: string;
+  dateRange: string;
+  timeRange: string;
+  venue: string;
+  location: string;
+  registrationFee?: string;
+  arrivalDepartureNote?: string;
+  contactPhones: string[];
+  posterSrc: string;
+  posterAlt: string;
+  sneakPeekPhrases: string[];
+}
+
+export const UPCOMING_EVENTS: UpcomingEvent[] = [
+  {
+    id: 'daurar-jamiut-tirmizi-dec-2026',
+    tag: 'Upcoming Daurah',
+    title: "Daurar Littafin Jami'ut Tirmizi",
+    edition: 'Zama na (4) Karshe · Final Session',
+    speaker: 'Sheikh Muhammad Kabiru Umar Maru',
+    dateRange: '24th – 26th December, 2026',
+    timeRange: '09:00 AM – 09:00 PM',
+    venue: 'Nurul Huda Islamic Centre (LASANCO)',
+    location: 'Kano Road, Nguru, Yobe State, Nigeria',
+    registrationFee: '₦2,000',
+    arrivalDepartureNote: 'Arrival: 23rd Dec · Departure: 27th Dec, 2026',
+    contactPhones: ['0813 8617762', '08069546833'],
+    posterSrc: '/assets/events/daurah-jamiut-tirmizi-2026.jpg',
+    posterAlt:
+      "Official flyer for Daurar Littafin Jami'ut Tirmizi (zama na 4 karshe) presented by Sheikh Muhammad Kabiru Umar Maru, 24th–26th December 2026 at Nurul Huda Islamic Centre, Nguru, Yobe State",
+    sneakPeekPhrases: [
+      "Upcoming: Daurar Littafin Jami'ut Tirmizi",
+      '24th – 26th December, 2026 · Nguru, Yobe State',
+      'Sheikh Muhammad Kabiru Umar Maru · Final Session',
+    ],
+  },
+];
 
 export interface GovernanceBody {
   id: string;

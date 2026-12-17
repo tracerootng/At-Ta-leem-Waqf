@@ -64,6 +64,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 { label: 'About the Foundation', route: '/about' as PageRoute },
                 { label: "Chairman's Profile", route: '/chairman' as PageRoute },
                 { label: 'Our Programmes', route: '/programmes' as PageRoute },
+                { label: 'News & Events', route: '/events' as PageRoute },
                 { label: 'Photo Gallery', route: '/gallery' as PageRoute },
                 { label: 'Transparency & Reports', route: '/transparency' as PageRoute },
                 { label: 'Contact Secretariat', route: '/contact' as PageRoute },
