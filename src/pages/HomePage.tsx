@@ -292,89 +292,75 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       {/* SECTION 01: ABOUT THE FOUNDATION */}
       <section className="py-20 lg:py-28 bg-[#FAF8F1]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
             <Reveal className="lg:col-span-5">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#124B35] mb-3">
-                01 · About the Foundation
+                01 · About
               </p>
-              <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-6">
-                Transforming Seasonal Support Into Perpetual Scholarship
+              <h2 className="text-3xl sm:text-4xl font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-5">
+                Perpetual Endowment for Sacred Knowledge
               </h2>
-              <p className="text-base text-[#334139] leading-relaxed mb-8 font-medium">
-                At-Ta&rsquo;leem Waqf Foundation is a perpetual Islamic endowment built to sustain
-                classical Hadith texts, Daurat Al-Hadeeth gatherings, and student welfare across
-                Northern Nigeria.
+              <p className="text-base text-[#334139] leading-relaxed mb-7">
+                Sustaining classical Hadith texts, Daurat Al-Hadeeth gatherings, and student welfare
+                across Northern Nigeria.
               </p>
               <button
                 type="button"
                 onClick={() => onNavigate('/about')}
-                className="inline-flex items-center gap-2 text-sm sm:text-[15px] font-bold text-[#124B35] hover:text-[#176B4D] border-b-2 border-[#C5A15B] pb-1 transition-colors"
+                className="inline-flex items-center gap-2 text-sm font-bold text-[#124B35] hover:text-[#176B4D] border-b-2 border-[#C5A15B] pb-1 transition-colors"
               >
-                <span>Read Institutional Overview &amp; Governance</span>
+                <span>About &amp; Governance</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             </Reveal>
 
-            <div className="lg:col-span-7 space-y-8">
-              {/* Vision & Mission Modern Cards */}
+            <div className="lg:col-span-7 space-y-6">
+              {/* Vision & Mission Cards */}
               <StaggerGrid className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <StaggerItem>
-                  <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#D9D0B8] shadow-institutional p-7 relative overflow-hidden">
+                  <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#D9D0B8] shadow-institutional p-6 relative overflow-hidden">
                     <div
                       aria-hidden="true"
                       className="absolute top-0 inset-x-0 h-[3.5px] bg-waqf-progress-bar"
                     />
-                    <p className="text-xs font-mono uppercase tracking-[0.14em] text-[#8A6721] font-bold mb-3">
+                    <h3 className="text-lg font-bold text-[#124B35] tracking-[-0.02em] mb-2">
                       Vision
-                    </p>
-                    <h3 className="text-xl font-bold text-[#124B35] tracking-[-0.02em] mb-3">
-                      Enduring Institutional Light
                     </h3>
-                    <p className="text-[15px] text-[#334139] leading-relaxed">
-                      A self-sustaining endowment preserving authentic Hadith scholarship across all
-                      19 Northern Nigerian states.
+                    <p className="text-sm text-[#334139] leading-relaxed">
+                      Self-sustaining Hadith scholarship across all 19 Northern Nigerian states.
                     </p>
                   </div>
                 </StaggerItem>
 
                 <StaggerItem>
-                  <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#D9D0B8] shadow-institutional p-7 relative overflow-hidden">
+                  <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#D9D0B8] shadow-institutional p-6 relative overflow-hidden">
                     <div
                       aria-hidden="true"
                       className="absolute top-0 inset-x-0 h-[3.5px] bg-waqf-gradient-gold"
                     />
-                    <p className="text-xs font-mono uppercase tracking-[0.14em] text-[#8A6721] font-bold mb-3">
+                    <h3 className="text-lg font-bold text-[#124B35] tracking-[-0.02em] mb-2">
                       Mission
-                    </p>
-                    <h3 className="text-xl font-bold text-[#124B35] tracking-[-0.02em] mb-3">
-                      Accessible Texts &amp; Sustained Gatherings
                     </h3>
-                    <p className="text-[15px] text-[#334139] leading-relaxed">
-                      Subsidizing classical Hadith books, equipping Daurat Al-Hadeeth sessions, and
-                      supporting indigent students.
+                    <p className="text-sm text-[#334139] leading-relaxed">
+                      Subsidizing classical books, equipping Daurah venues, and supporting students.
                     </p>
                   </div>
                 </StaggerItem>
               </StaggerGrid>
 
-              {/* Core Values Clean Hairline Grid */}
-              <Reveal delay={0.12} className="pt-2">
-                <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#124B35] mb-5">
-                  Core Values
-                </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
+              {/* Core Values Compact Grid */}
+              <Reveal delay={0.12}>
+                <div className="grid grid-cols-2 gap-4">
                   {CORE_VALUES.map((val) => (
-                    <div key={val.term} className="pb-5 border-b border-[#D9D0B8]">
-                      <div className="flex flex-wrap items-baseline gap-2 mb-1.5">
-                        <h3 className="text-lg font-bold text-[#124B35] tracking-[-0.015em]">
-                          {val.term}
-                        </h3>
-                        <span className="text-xs font-semibold text-[#8A6721]">
-                          · {val.arabicTransliteration}
-                        </span>
-                      </div>
-                      <p className="text-[15px] text-[#334139] leading-relaxed">
-                        {val.description}
+                    <div
+                      key={val.term}
+                      className="rounded-xl bg-[#FFFFFF] border border-[#D9D0B8] px-4 py-3.5"
+                    >
+                      <h3 className="text-base font-bold text-[#124B35] tracking-[-0.015em]">
+                        {val.term}
+                      </h3>
+                      <p className="text-xs font-semibold text-[#8A6721] mt-0.5">
+                        {val.arabicTransliteration}
                       </p>
                     </div>
                   ))}
@@ -421,27 +407,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   {CHAIRMAN_PROFILE.role} · {CHAIRMAN_PROFILE.organization}
                 </p>
 
-                <p className="text-[15px] sm:text-base text-[#F3EFE4] leading-relaxed mb-7 max-w-2xl font-medium">
+                <p className="text-[15px] sm:text-base text-[#F3EFE4] leading-relaxed mb-6 max-w-2xl">
                   {CHAIRMAN_PROFILE.shortSummary}
                 </p>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 py-5 mb-8 border-y border-[#FAF8F1]/20 max-w-2xl">
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1">
-                      Primary Teaching Base
-                    </p>
-                    <p className="text-sm sm:text-[15px] font-semibold text-[#FFFFFF]">
-                      {CHAIRMAN_PROFILE.teachingBase}
-                    </p>
-                  </div>
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1">
-                      Fiduciary Mandate
-                    </p>
-                    <p className="text-sm sm:text-[15px] font-semibold text-[#FFFFFF]">
-                      Amanah · Khidmatul &rsquo;Ilm · Istidamah
-                    </p>
-                  </div>
+                <div className="py-4 mb-7 border-y border-[#FAF8F1]/20 max-w-xl">
+                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1">
+                    Primary Teaching Base
+                  </p>
+                  <p className="text-sm sm:text-[15px] font-semibold text-[#FFFFFF]">
+                    {CHAIRMAN_PROFILE.teachingBase}
+                  </p>
                 </div>
 
                 <div className="flex flex-wrap items-center gap-4">
@@ -502,22 +478,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   className="h-full rounded-2xl bg-[#FFFFFF] border border-[#D9D0B8] hover:border-[#C5A15B] shadow-institutional p-7 sm:p-9 flex flex-col justify-between transition-colors duration-200"
                 >
                   <div>
-                    <div className="flex flex-wrap items-baseline justify-between gap-2 pb-4 mb-5 border-b border-[#D9D0B8]">
-                      <span className="font-mono text-xs tracking-[0.14em] text-[#8A6721] font-bold">
-                        PILLAR {pillar.number}
-                      </span>
-                      <span className="text-xs font-semibold text-[#334139]">
-                        {pillar.arabicSubtitle}
-                      </span>
-                    </div>
+                    <p className="font-mono text-xs tracking-[0.14em] text-[#8A6721] font-bold mb-3">
+                      PILLAR {pillar.number}
+                    </p>
 
-                    <h3 className="text-xl sm:text-2xl font-bold text-[#124B35] tracking-[-0.02em] leading-snug mb-3">
+                    <h3 className="text-xl sm:text-2xl font-bold text-[#124B35] tracking-[-0.02em] leading-snug mb-5">
                       {pillar.title}
                     </h3>
-
-                    <p className="text-[15px] text-[#334139] leading-relaxed mb-6 font-medium">
-                      {pillar.shortDescription}
-                    </p>
 
                     <ul className="space-y-2.5 mb-8">
                       {pillar.highlights.map((item) => (
@@ -564,17 +531,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       {/* SECTION 03: OUR IMPACT — STRATEGIC TARGETS */}
       <section className="py-20 lg:py-28 bg-[#FAF8F1]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Reveal className="max-w-3xl mb-14">
+          <Reveal className="max-w-2xl mb-12">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#124B35] mb-3">
-              03 · Strategic Plan Targets (Not Achieved Results)
+              03 · Strategic Targets
             </p>
-            <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em]">
               Measured Expansion Across Northern Nigeria
             </h2>
-            <p className="text-[15px] sm:text-base text-[#334139] leading-relaxed font-medium">
-              Institutional targets from our strategic plan (not achieved outcomes). Verified
-              results are published after each cycle.
-            </p>
           </Reveal>
 
           <StaggerGrid className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -610,10 +573,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                       />
                     </div>
 
-                    <h3 className="text-lg font-bold text-[#124B35] tracking-[-0.015em] mb-2">
+                    <h3 className="text-base font-bold text-[#124B35] tracking-[-0.015em]">
                       {item.title}
                     </h3>
-                    <p className="text-[15px] text-[#334139] leading-relaxed">{item.detail}</p>
                   </div>
                 </div>
               </StaggerItem>
@@ -625,17 +587,13 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       {/* SECTION 04: OUR FINANCIAL MODEL */}
       <section className="py-20 lg:py-28 bg-[#F2EDE0] border-y border-[#D9D0B8]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Reveal className="max-w-3xl mb-12">
+          <Reveal className="max-w-2xl mb-10">
             <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#124B35] mb-3">
               04 · Our Financial Model
             </p>
-            <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-4">
-              Balancing Immediate Scholarship Relief With Perpetual Capital
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em]">
+              Immediate Support &amp; Perpetual Capital
             </h2>
-            <p className="text-base text-[#334139] leading-relaxed font-medium">
-              A transparent two-window split preserving endowment principal while funding active
-              Daurat Al-Hadeeth gatherings.
-            </p>
           </Reveal>
 
           <Reveal delay={0.08}>
@@ -652,13 +610,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#124B35] mb-3">
                 05 · Shaffafiyyah &amp; Stewardship
               </p>
-              <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-5">
-                Transparency &amp; Accountability Built Into Governance
+              <h2 className="text-3xl sm:text-4xl font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-7">
+                Transparency &amp; Accountability
               </h2>
-              <p className="text-base text-[#334139] leading-relaxed mb-8 font-medium">
-                Regular financial disclosures, post-Daurah reconciliations, and independent Shariah
-                oversight—with zero estimated figures.
-              </p>
               <motion.button
                 whileHover={{ y: -2 }}
                 whileTap={{ scale: 0.98 }}
@@ -700,14 +654,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <div className="max-w-2xl">
               <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#124B35] mb-3">
-                06 · Visual Archive · Daurat Al-Hadeeth
+                06 · Photo Gallery
               </p>
-              <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-4">
-                Inside the Gatherings of Sacred Knowledge
+              <h2 className="text-3xl sm:text-4xl font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em]">
+                Daurat Al-Hadeeth Gatherings
               </h2>
-              <p className="text-[15px] sm:text-base text-[#334139] leading-relaxed font-medium">
-                Candid moments from Daurat Al-Hadeeth gatherings across Northern Nigeria.
-              </p>
             </div>
 
             <motion.button
@@ -859,18 +810,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-islamic-lattice-dark opacity-70"
         />
-        <Reveal className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 text-center">
-          <WaqfEmblem className="w-8 h-8 text-[#F0D594] mx-auto mb-6" />
-          <p className="text-xs font-mono font-bold uppercase tracking-[0.18em] text-[#F0D594] mb-4">
-            Sadaqah Jariyah · Open-Amount Endowment Giving
-          </p>
-          <h2 className="text-3xl sm:text-5xl font-bold text-[#FFFFFF] leading-[1.08] tracking-[-0.03em] mb-5">
-            Be Part of a Legacy That Continues to Give.
+        <Reveal className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 text-center">
+          <WaqfEmblem className="w-8 h-8 text-[#F0D594] mx-auto mb-5" />
+          <h2 className="text-3xl sm:text-5xl font-bold text-[#FFFFFF] leading-[1.08] tracking-[-0.03em] mb-8">
+            Sustain Sacred Knowledge for Generations.
           </h2>
-          <p className="text-base sm:text-lg text-[#F3EFE4] font-medium leading-relaxed max-w-2xl mx-auto mb-10">
-            Your contribution today can help sustain Islamic scholarship and benefit generations of
-            students of knowledge.
-          </p>
           <motion.button
             whileHover={{ y: -2 }}
             whileTap={{ scale: 0.98 }}

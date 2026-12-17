@@ -33,16 +33,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-islamic-lattice-dark opacity-70"
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-16 lg:py-24">
-          <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#DFC285] mb-4">
-            About the Institution
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-14 lg:py-20">
+          <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#DFC285] mb-3">
+            About Us
           </p>
-          <h1 className="text-3xl sm:text-5xl lg:text-[3.5rem] font-semibold text-[#FAF8F1] leading-[1.08] tracking-[-0.03em] max-w-3xl mb-5">
-            An Enduring Waqf Architecture for Prophetic Scholarship
+          <h1 className="text-3xl sm:text-5xl font-semibold text-[#FAF8F1] leading-[1.08] tracking-[-0.03em] max-w-3xl">
+            Enduring Waqf for Prophetic Scholarship
           </h1>
-          <p className="text-base sm:text-lg text-[#E8DFC8] leading-relaxed max-w-2xl">
-            Anchored on permanent, Shariah-governed Waqf footing across Northern Nigeria.
-          </p>
         </div>
       </section>
 
@@ -52,31 +49,23 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             <Reveal className="lg:col-span-7">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#176B4D] mb-3">
-                Foundation Background &amp; Identity
+                Background
               </p>
-              <h2 className="text-3xl sm:text-4xl font-semibold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-6">
-                From Seasonal Fundraising to Intergenerational Stewardship
+              <h2 className="text-3xl sm:text-4xl font-semibold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-5">
+                From Seasonal Support to Perpetual Stewardship
               </h2>
 
-              <div className="space-y-5 text-[15px] sm:text-base text-[#1C2520] leading-[1.8] max-w-prose">
-                <p>
-                  Termly Daurat Al-Hadeeth sessions across Northern Nigeria unite scholars and{' '}
-                  Talabatul &rsquo;Ilm around classical Hadith texts, yet communities often face
-                  recurring venue costs, rising book prices, and student welfare gaps.
-                </p>
-                <p className="text-[#334139]">
-                  At-Ta&rsquo;leem Waqf Foundation replaces ad-hoc seasonal appeals with perpetual
-                  Waqf stewardship—preserving endowment principal under Fiqh al-Waqf while funding
-                  immediate termly scholarship needs with open accountability.
-                </p>
-              </div>
+              <p className="text-[15px] sm:text-base text-[#334139] leading-[1.75] max-w-prose">
+                At-Ta&rsquo;leem Waqf Foundation replaces ad-hoc seasonal appeals with permanent
+                Waqf stewardship—preserving endowment principal under Fiqh al-Waqf while funding
+                books, Daurat Al-Hadeeth venues, and student welfare across Northern Nigeria.
+              </p>
             </Reveal>
 
             <Reveal delay={0.1} className="lg:col-span-5">
               <MediaFrame
                 src={MEDIA_ASSETS.hadithLibrary}
                 alt="Classical leather-bound Hadith volumes on carved wooden bookshelves beside a wooden bookstand"
-                caption="Classical Hadith compilations and structured textual study stand at the centre of the Foundation’s endowment mandate."
                 aspectClass="aspect-[4/3]"
               />
             </Reveal>
@@ -89,16 +78,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
           <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <StaggerItem>
-              <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-8 sm:p-10 relative overflow-hidden">
+              <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-7 sm:p-8 relative overflow-hidden">
                 <div
                   aria-hidden="true"
                   className="absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#124B35] to-[#C5A15B]"
                 />
-                <p className="text-xs font-mono uppercase tracking-[0.16em] text-[#C5A15B] font-semibold mb-3">
+                <h2 className="text-2xl font-semibold text-[#124B35] tracking-[-0.025em] mb-3">
                   Our Vision
-                </p>
-                <h2 className="text-2xl sm:text-3xl font-semibold text-[#124B35] tracking-[-0.025em] mb-4">
-                  Knowledge Preserved for Every Generation
                 </h2>
                 <p className="text-[15px] text-[#334139] leading-relaxed">
                   A self-sustaining Islamic endowment supporting Hadith scholarship and Daurat
@@ -108,16 +94,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             </StaggerItem>
 
             <StaggerItem>
-              <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-8 sm:p-10 relative overflow-hidden">
+              <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-7 sm:p-8 relative overflow-hidden">
                 <div
                   aria-hidden="true"
                   className="absolute top-0 inset-x-0 h-[3px] bg-gradient-to-r from-[#C5A15B] to-[#124B35]"
                 />
-                <p className="text-xs font-mono uppercase tracking-[0.16em] text-[#C5A15B] font-semibold mb-3">
+                <h2 className="text-2xl font-semibold text-[#124B35] tracking-[-0.025em] mb-3">
                   Our Mission
-                </p>
-                <h2 className="text-2xl sm:text-3xl font-semibold text-[#124B35] tracking-[-0.025em] mb-4">
-                  Structured Support Rooted in Fiqh al-Waqf
                 </h2>
                 <p className="text-[15px] text-[#334139] leading-relaxed">
                   Preserve Waqf principal in Shariah-compliant vehicles while funding book subsidies,
@@ -146,15 +129,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               <StaggerItem key={value.term}>
                 <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-7 flex flex-col justify-between">
                   <div>
-                    <p className="font-mono text-xs text-[#C5A15B] font-semibold mb-4 tabular-nums">
+                    <p className="font-mono text-xs text-[#C5A15B] font-semibold mb-3 tabular-nums">
                       0{index + 1} · {value.arabicTransliteration}
                     </p>
-                    <h3 className="text-xl font-semibold text-[#124B35] tracking-[-0.02em] mb-1.5">
+                    <h3 className="text-xl font-semibold text-[#124B35] tracking-[-0.02em] mb-2.5">
                       {value.term}
                     </h3>
-                    <p className="text-xs font-semibold text-[#176B4D] mb-4">
-                      {value.englishTitle}
-                    </p>
                     <p className="text-sm text-[#334139] leading-relaxed">{value.description}</p>
                   </div>
                 </div>
@@ -216,25 +196,21 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
       {/* Governance Structure */}
       <section className="py-20 lg:py-24 bg-[#F2EDE0] border-t border-[#E2DAC6]">
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-          <Reveal className="max-w-3xl mb-14">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#176B4D] mb-3">
+          <Reveal className="max-w-2xl mb-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#176B4D] mb-2">
               Institutional Safeguards
             </p>
-            <h2 className="text-3xl sm:text-4xl font-semibold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-4">
+            <h2 className="text-3xl sm:text-4xl font-semibold text-[#124B35] leading-[1.12] tracking-[-0.03em]">
               Governance Structure
             </h2>
-            <p className="text-base text-[#334139] leading-relaxed">
-              Three governance organs separating fiduciary custody, Shariah oversight, and local
-              execution.
-            </p>
           </Reveal>
 
           <StaggerGrid className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             {GOVERNANCE_BODIES.map((body) => (
               <StaggerItem key={body.id}>
-                <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-7 sm:p-8 flex flex-col justify-between">
+                <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-7 flex flex-col justify-between">
                   <div>
-                    <p className="font-mono text-xs text-[#C5A15B] font-semibold tracking-[0.14em] mb-3">
+                    <p className="font-mono text-xs text-[#C5A15B] font-semibold tracking-[0.14em] mb-2">
                       ORGAN {body.index}
                     </p>
                     <h3 className="text-xl font-semibold text-[#124B35] tracking-[-0.02em] mb-1">
@@ -243,7 +219,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                     <p className="text-xs font-semibold text-[#176B4D] pb-4 mb-4 border-b border-[#E2DAC6]">
                       {body.subtitle}
                     </p>
-                    <p className="text-sm text-[#334139] leading-relaxed mb-5">{body.mandate}</p>
                     <ul className="space-y-2.5">
                       {body.responsibilities.map((resp) => (
                         <li key={resp} className="flex items-start gap-2.5 text-sm text-[#1C2520]">
@@ -261,11 +236,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             ))}
           </StaggerGrid>
 
-          <Reveal className="mt-12 pt-8 border-t border-[#E2DAC6] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <p className="text-sm text-[#334139] max-w-2xl">
-              Interested in learning how these governance organs oversee funds and post-Daurah
-              reconciliations?
-            </p>
+          <Reveal className="mt-10 pt-6 border-t border-[#E2DAC6] flex justify-end">
             <button
               type="button"
               onClick={() => onNavigate('/transparency')}
