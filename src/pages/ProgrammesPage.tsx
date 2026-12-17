@@ -40,28 +40,24 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-islamic-lattice-dark opacity-70"
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-16 lg:py-24">
-          <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#DFC285] mb-4">
-            Strategic Pillars · Khidmatul &rsquo;Ilm
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-14 lg:py-20">
+          <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#DFC285] mb-3">
+            Our Programmes
           </p>
-          <h1 className="text-3xl sm:text-5xl lg:text-[3.5rem] font-semibold text-[#FAF8F1] leading-[1.08] tracking-[-0.03em] max-w-3xl mb-5">
-            Four Pillars Sustaining Hadith Scholarship
+          <h1 className="text-3xl sm:text-5xl font-semibold text-[#FAF8F1] leading-[1.08] tracking-[-0.03em] max-w-3xl">
+            Four Pillars of Scholarship
           </h1>
-          <p className="text-base sm:text-lg text-[#E8DFC8] leading-relaxed max-w-2xl">
-            Supporting Hadith books, Daurat Al-Hadeeth logistics, and perpetual Waqf capital.
-          </p>
         </div>
       </section>
 
       {/* Editorial Photography Diptych */}
-      <section className="py-14 bg-[#F2EDE0] border-b border-[#E2DAC6]">
+      <section className="py-12 bg-[#F2EDE0] border-b border-[#E2DAC6]">
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <Reveal>
               <MediaFrame
                 src={MEDIA_ASSETS.hadithLibrary}
                 alt="Classical Hadith books on cedar shelves with a carved wooden bookstand"
-                caption="Pillar 01 — Subsidizing authentic classical Hadith compilations and establishing Waqf lending libraries."
                 aspectClass="aspect-[4/3]"
               />
             </Reveal>
@@ -69,7 +65,6 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
               <MediaFrame
                 src={MEDIA_ASSETS.daurahColonnade}
                 alt="Peaceful stone arched study hall colonnade prepared with prayer mats for a Hadith gathering"
-                caption="Pillar 02 — Preparing dignified study venues, hospitality, and audio archiving for Daurat Al-Hadeeth."
                 aspectClass="aspect-[4/3]"
               />
             </Reveal>
@@ -77,18 +72,13 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
         </div>
       </section>
 
-      {/* Filter Bar & Detailed Pillar Cards */}
-      <section className="py-16 lg:py-24">
+      {/* Filter Bar & Pillar Cards */}
+      <section className="py-14 lg:py-20">
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-8 mb-12 border-b border-[#E2DAC6]">
-            <div>
-              <h2 className="text-2xl sm:text-3xl font-semibold text-[#124B35] tracking-[-0.025em]">
-                Detailed Programme Specifications
-              </h2>
-              <p className="text-sm text-[#334139] mt-1">
-                Filter by pillar to view objectives, activities, and beneficiaries.
-              </p>
-            </div>
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 mb-10 border-b border-[#E2DAC6]">
+            <h2 className="text-2xl sm:text-3xl font-semibold text-[#124B35] tracking-[-0.025em]">
+              Programme Pillars
+            </h2>
 
             <div
               role="tablist"
@@ -132,13 +122,13 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
             {visiblePillars.map((pillar, idx) => (
               <React.Fragment key={pillar.id}>
                 <Reveal>
-                  <article className="rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-7 sm:p-10 lg:p-12">
-                    <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-7 mb-8 border-b border-[#E2DAC6]">
+                  <article className="rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-6 sm:p-9">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-6 border-b border-[#E2DAC6]">
                       <div>
-                        <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#C5A15B] font-semibold mb-2">
-                          Strategic Pillar {pillar.number} · {pillar.arabicSubtitle}
+                        <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#C5A15B] font-semibold mb-1">
+                          Pillar {pillar.number}
                         </p>
-                        <h3 className="text-2xl sm:text-3xl font-semibold text-[#124B35] tracking-[-0.025em]">
+                        <h3 className="text-2xl font-semibold text-[#124B35] tracking-[-0.025em]">
                           {pillar.title}
                         </h3>
                       </div>
@@ -152,39 +142,22 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
                         }}
                         className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-semibold bg-[#124B35] text-[#FAF8F1] hover:bg-[#176B4D] transition-colors self-start md:self-auto whitespace-nowrap min-h-[42px]"
                       >
-                        <span>Support This Pillar</span>
+                        <span>Support Pillar</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </motion.button>
                     </div>
 
-                    <p className="text-[15px] sm:text-base text-[#1C2520] leading-relaxed max-w-3xl mb-10">
+                    <p className="text-[15px] text-[#334139] leading-relaxed max-w-2xl mb-7">
                       {pillar.shortDescription}
                     </p>
 
-                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10 pb-8 border-b border-[#E2DAC6]">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div>
-                        <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#176B4D] mb-4">
-                          Strategic Objectives
+                        <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#176B4D] mb-3">
+                          Key Activities
                         </h4>
-                        <ul className="space-y-3 text-sm text-[#334139] leading-relaxed">
-                          {pillar.objectives.map((item) => (
-                            <li key={item} className="flex items-start gap-2.5">
-                              <span
-                                aria-hidden="true"
-                                className="mt-2 w-1.5 h-1.5 bg-[#C5A15B] rotate-45 shrink-0"
-                              />
-                              <span>{item}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-
-                      <div>
-                        <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#176B4D] mb-4">
-                          Core Activities
-                        </h4>
-                        <ul className="space-y-3 text-sm text-[#334139] leading-relaxed">
-                          {pillar.activities.map((item) => (
+                        <ul className="space-y-2.5 text-sm text-[#334139] leading-relaxed">
+                          {pillar.activities.slice(0, 3).map((item) => (
                             <li key={item} className="flex items-start gap-2.5">
                               <span
                                 aria-hidden="true"
@@ -197,11 +170,11 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
                       </div>
 
                       <div>
-                        <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#176B4D] mb-4">
-                          Intended Beneficiaries
+                        <h4 className="text-xs font-semibold uppercase tracking-[0.14em] text-[#176B4D] mb-3">
+                          Beneficiaries
                         </h4>
-                        <ul className="space-y-3 text-sm text-[#334139] leading-relaxed">
-                          {pillar.beneficiaries.map((item) => (
+                        <ul className="space-y-2.5 text-sm text-[#334139] leading-relaxed">
+                          {pillar.beneficiaries.slice(0, 3).map((item) => (
                             <li key={item} className="flex items-start gap-2.5">
                               <span
                                 aria-hidden="true"
@@ -212,15 +185,6 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
                           ))}
                         </ul>
                       </div>
-                    </div>
-
-                    <div className="pt-6">
-                      <p className="text-xs sm:text-sm text-[#334139]">
-                        <strong className="font-semibold text-[#124B35]">
-                          Funding Window Alignment:
-                        </strong>{' '}
-                        {pillar.fundingAlignment}
-                      </p>
                     </div>
                   </article>
                 </Reveal>

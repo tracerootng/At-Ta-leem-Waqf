@@ -64,42 +64,32 @@ export const TransparencyPage: React.FC<TransparencyPageProps> = ({ onNavigate }
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-islamic-lattice-dark opacity-70"
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-16 lg:py-24">
-          <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#DFC285] mb-4">
-            Shaffafiyyah · Public Accountability Archive
+        <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-14 lg:py-20">
+          <p className="text-xs font-mono uppercase tracking-[0.18em] text-[#DFC285] mb-3">
+            Transparency
           </p>
-          <h1 className="text-3xl sm:text-5xl lg:text-[3.5rem] font-semibold text-[#FAF8F1] leading-[1.08] tracking-[-0.03em] max-w-3xl mb-5">
-            Transparency, Reconciliations &amp; Endowment Reporting
+          <h1 className="text-3xl sm:text-5xl font-semibold text-[#FAF8F1] leading-[1.08] tracking-[-0.03em] max-w-3xl">
+            Reports &amp; Accountability
           </h1>
-          <p className="text-base sm:text-lg text-[#E8DFC8] leading-relaxed max-w-2xl">
-            Published governance policy PDFs and our public reporting schedule.
-          </p>
         </div>
       </section>
 
       {/* Authentic Disclosure Notice */}
       <section className="bg-[#F2EDE0] border-b border-[#E2DAC6]">
-        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row md:items-center gap-4">
-          <ShieldCheck className="w-5 h-5 text-[#124B35] shrink-0" aria-hidden="true" />
-          <p className="text-sm text-[#1C2520] leading-relaxed">
-            <strong className="font-semibold text-[#124B35]">
-              Authentic Disclosure:
-            </strong>{' '}
-            No placeholder totals or estimated balances are shown. Verified reports are published
-            after each operational cycle closes.
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-4 flex items-center gap-3">
+          <ShieldCheck className="w-4 h-4 text-[#124B35] shrink-0" aria-hidden="true" />
+          <p className="text-xs sm:text-sm font-medium text-[#1C2520]">
+            Verified reports are published after each cycle closes—never placeholder estimates.
           </p>
         </div>
       </section>
 
       {/* Filterable Document Archive */}
-      <section className="py-16 lg:py-24">
+      <section className="py-14 lg:py-20">
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-          <Reveal className="mb-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#176B4D] mb-2">
-              Public Document Register
-            </p>
-            <h2 className="text-2xl sm:text-4xl font-semibold text-[#124B35] tracking-[-0.025em] mb-6">
-              Governance Charters &amp; Scheduled Public Reports
+          <Reveal className="mb-8">
+            <h2 className="text-2xl sm:text-3xl font-semibold text-[#124B35] tracking-[-0.025em] mb-5">
+              Documents &amp; Reports
             </h2>
 
             <div
@@ -145,46 +135,36 @@ export const TransparencyPage: React.FC<TransparencyPageProps> = ({ onNavigate }
               return (
                 <div
                   key={doc.id}
-                  className="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start hover:bg-[#FAF8F1]/60 transition-colors"
+                  className="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-4 items-center hover:bg-[#FAF8F1]/60 transition-colors"
                 >
                   <div className="lg:col-span-3">
-                    <p className="font-mono text-xs text-[#124B35] font-semibold tabular-nums mb-1">
+                    <p className="font-mono text-xs text-[#124B35] font-semibold tabular-nums">
                       {doc.referenceCode}
                     </p>
-                    <p className="text-xs font-medium text-[#334139]">{doc.category}</p>
                     <p className="text-xs text-[#334139] mt-0.5">{doc.cycle}</p>
                   </div>
 
                   <div className="lg:col-span-6">
-                    <h3 className="text-xl font-semibold text-[#124B35] tracking-[-0.015em] mb-2">
+                    <h3 className="text-lg font-semibold text-[#124B35] tracking-[-0.015em]">
                       {doc.title}
                     </h3>
-                    <p className="text-sm text-[#334139] leading-relaxed">{doc.summary}</p>
                   </div>
 
-                  <div className="lg:col-span-3 flex flex-col sm:flex-row lg:flex-col items-start lg:items-end justify-between gap-3">
-                    <p
-                      className={`text-xs font-mono ${
-                        isPublished ? 'text-[#176B4D] font-semibold' : 'text-[#334139]'
-                      }`}
-                    >
-                      {doc.statusLabel}
-                    </p>
-
+                  <div className="lg:col-span-3 flex items-center lg:justify-end">
                     {isPublished ? (
                       <motion.button
                         whileTap={{ scale: 0.97 }}
                         type="button"
                         onClick={() => handleDownloadPdf(doc)}
-                        className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#124B35] text-[#FAF8F1] hover:bg-[#176B4D] transition-colors whitespace-nowrap min-h-[42px]"
+                        className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold bg-[#124B35] text-[#FAF8F1] hover:bg-[#176B4D] transition-colors whitespace-nowrap min-h-[40px]"
                       >
                         <Download className="w-3.5 h-3.5" />
-                        <span>{justDownloaded ? 'PDF Downloaded' : 'Download PDF'}</span>
+                        <span>{justDownloaded ? 'Downloaded' : 'Download PDF'}</span>
                       </motion.button>
                     ) : (
-                      <span className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-medium text-[#334139] bg-[#F2EDE0] border border-[#E2DAC6] whitespace-nowrap">
+                      <span className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-medium text-[#334139] bg-[#F2EDE0] border border-[#E2DAC6] whitespace-nowrap">
                         <Clock className="w-3.5 h-3.5" aria-hidden="true" />
-                        <span>Awaiting Cycle Close</span>
+                        <span>Forthcoming</span>
                       </span>
                     )}
                   </div>
@@ -193,33 +173,24 @@ export const TransparencyPage: React.FC<TransparencyPageProps> = ({ onNavigate }
             })}
           </div>
 
-          <StaggerGrid className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <StaggerGrid className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-5">
             {[
               {
-                index: 'Control 01',
                 title: 'Segregated Fund Tracking',
-                detail:
-                  'Waqf Corpus pledges and 60% perpetual allocations are recorded separately from immediate termly expenses.',
+                detail: 'Waqf Corpus pledges kept separate from operational expenses.',
               },
               {
-                index: 'Control 02',
                 title: 'Post-Daurah Vouching',
-                detail:
-                  'State Liaison Committees submit itemized receipts and distribution logs after each gathering.',
+                detail: 'Itemized receipts and distribution logs verified per gathering.',
               },
               {
-                index: 'Control 03',
-                title: 'Shariah Advisory Certification',
-                detail:
-                  'Annual reviews include formal Shariah Advisory Council verification of Fiqh al-Waqf compliance.',
+                title: 'Shariah Oversight',
+                detail: 'Annual Fiqh al-Waqf compliance review by the Advisory Council.',
               },
             ].map((item) => (
-              <StaggerItem key={item.index}>
-                <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-7">
-                  <p className="font-mono text-xs text-[#C5A15B] font-semibold uppercase tracking-[0.14em] mb-3">
-                    {item.index}
-                  </p>
-                  <h3 className="text-xl font-semibold text-[#124B35] tracking-[-0.02em] mb-2">
+              <StaggerItem key={item.title}>
+                <div className="h-full rounded-2xl bg-[#FFFFFF] border border-[#E2DAC6] shadow-institutional p-6">
+                  <h3 className="text-lg font-semibold text-[#124B35] tracking-[-0.02em] mb-1.5">
                     {item.title}
                   </h3>
                   <p className="text-sm text-[#334139] leading-relaxed">{item.detail}</p>
@@ -228,16 +199,13 @@ export const TransparencyPage: React.FC<TransparencyPageProps> = ({ onNavigate }
             ))}
           </StaggerGrid>
 
-          <Reveal className="mt-14 pt-8 border-t border-[#E2DAC6] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <p className="text-sm text-[#334139]">
-              Questions regarding our accounting policies or donor narration tracking?
-            </p>
+          <Reveal className="mt-10 pt-6 border-t border-[#E2DAC6] flex justify-end">
             <button
               type="button"
               onClick={() => onNavigate('/contact')}
               className="inline-flex items-center gap-2 text-sm font-semibold text-[#124B35] border-b-2 border-[#C5A15B] pb-1 hover:text-[#176B4D] transition-colors whitespace-nowrap"
             >
-              <span>Contact the Secretariat</span>
+              <span>Contact Secretariat</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </Reveal>
