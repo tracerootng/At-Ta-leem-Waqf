@@ -40,28 +40,23 @@ interface HomePageProps {
 const TRANSPARENCY_PILLARS = [
   {
     title: 'Financial Reporting',
-    detail:
-      'Disciplined ledger separation between the Perpetual Waqf Corpus and Immediate Termly Support accounts with periodic institutional disclosures.',
+    detail: 'Separate ledgers for the Perpetual Waqf Corpus and Immediate Support.',
   },
   {
     title: 'Annual Waqf Reports',
-    detail:
-      'Yearly stewardship publications reviewing capital preservation, ethical investment status, and programme disbursements.',
+    detail: 'Yearly reviews of capital preservation, investments, and disbursements.',
   },
   {
     title: 'Post-Daurah Reconciliations',
-    detail:
-      'Itemized post-gathering reconciliations compiled with State Daurah Liaison Committees after every supported Daurat Al-Hadeeth.',
+    detail: 'Itemized post-gathering accounting compiled with State Liaison Committees.',
   },
   {
     title: 'Shariah Advisory Oversight',
-    detail:
-      'Independent jurisprudential review ensuring every endowment vehicle and donor stipulation honours authentic Fiqh al-Waqf.',
+    detail: 'Independent review ensuring compliance with Fiqh al-Waqf.',
   },
   {
     title: 'Responsible Fund Management',
-    detail:
-      'Non-interest banking stewardship through Jaiz Bank under the fiduciary supervision of the Board of Custodians (Nazirs).',
+    detail: 'Non-interest banking via Jaiz Bank overseen by the Board of Custodians.',
   },
 ];
 
@@ -240,15 +235,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               <h2 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-bold text-[#124B35] leading-[1.12] tracking-[-0.03em] mb-6">
                 Transforming Seasonal Support Into Perpetual Scholarship
               </h2>
-              <p className="text-base text-[#334139] leading-relaxed mb-5 font-medium">
-                At-Ta&rsquo;leem Waqf Foundation is a perpetual Islamic endowment established to
-                move classical Hadith education across Northern Nigeria beyond fragile seasonal
-                fundraising toward durable, institutional continuity.
-              </p>
-              <p className="text-base text-[#334139] leading-relaxed mb-8">
-                By uniting preserved endowment capital with transparent termly operations, the
-                Foundation ensures authentic books, dignified Daurat Al-Hadeeth venues, and student
-                welfare remain sustained for generations of Talabatul &rsquo;Ilm.
+              <p className="text-base text-[#334139] leading-relaxed mb-8 font-medium">
+                At-Ta&rsquo;leem Waqf Foundation is a perpetual Islamic endowment built to sustain
+                classical Hadith texts, Daurat Al-Hadeeth gatherings, and student welfare across
+                Northern Nigeria.
               </p>
               <button
                 type="button"
@@ -276,9 +266,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                       Enduring Institutional Light
                     </h3>
                     <p className="text-[15px] text-[#334139] leading-relaxed">
-                      To build a self-sustaining, Shariah-governed Islamic endowment that preserves
-                      authentic Hadith scholarship and serves students of knowledge across all 19
-                      Northern Nigerian states for generations.
+                      A self-sustaining endowment preserving authentic Hadith scholarship across all
+                      19 Northern Nigerian states.
                     </p>
                   </div>
                 </StaggerItem>
@@ -296,9 +285,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                       Accessible Texts &amp; Sustained Gatherings
                     </h3>
                     <p className="text-[15px] text-[#334139] leading-relaxed">
-                      To mobilize ethical endowment capital and direct philanthropy to subsidize
-                      classical Hadith literature, support Daurat Al-Hadeeth logistics, and
-                      safeguard indigent students with transparent stewardship.
+                      Subsidizing classical Hadith books, equipping Daurat Al-Hadeeth sessions, and
+                      supporting indigent students.
                     </p>
                   </div>
                 </StaggerItem>
@@ -369,7 +357,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 </p>
 
                 <p className="text-[15px] sm:text-base text-[#F3EFE4] leading-relaxed mb-7 max-w-2xl font-medium">
-                  {CHAIRMAN_PROFILE.overviewParagraph}
+                  {CHAIRMAN_PROFILE.shortSummary}
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 py-5 mb-8 border-y border-[#FAF8F1]/20 max-w-2xl">
@@ -519,10 +507,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               Measured Expansion Across Northern Nigeria
             </h2>
             <p className="text-[15px] sm:text-base text-[#334139] leading-relaxed font-medium">
-              The benchmarks below represent the Foundation&rsquo;s formal{' '}
-              <strong className="font-bold text-[#141D18]">institutional strategic targets</strong>{' '}
-              set out in our strategic plan—not achieved historical outcomes. Verified actuals will
-              be published openly upon completion of each operational cycle.
+              Institutional targets from our strategic plan (not achieved outcomes). Verified
+              results are published after each cycle.
             </p>
           </Reveal>
 
@@ -564,9 +550,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                     </h3>
                     <p className="text-[15px] text-[#334139] leading-relaxed">{item.detail}</p>
                   </div>
-                  <p className="mt-6 pt-3 border-t border-[#D9D0B8] text-xs font-mono font-semibold text-[#334139]">
-                    Benchmark: Strategic Target
-                  </p>
                 </div>
               </StaggerItem>
             ))}
@@ -585,9 +568,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               Balancing Immediate Scholarship Relief With Perpetual Capital
             </h2>
             <p className="text-base text-[#334139] leading-relaxed font-medium">
-              Every contribution follows a transparent two-window allocation rule so donors know
-              with certainty how endowment principal is preserved while active Daurat Al-Hadeeth
-              gatherings receive immediate support.
+              A transparent two-window split preserving endowment principal while funding active
+              Daurat Al-Hadeeth gatherings.
             </p>
           </Reveal>
 
@@ -609,10 +591,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 Transparency &amp; Accountability Built Into Governance
               </h2>
               <p className="text-base text-[#334139] leading-relaxed mb-8 font-medium">
-                Public trust in an Islamic endowment depends on verifiable discipline. Our
-                accountability architecture commits the Foundation to regular financial disclosures,
-                post-Daurah reconciliations, and independent Shariah oversight—never publishing
-                unverified estimates as achieved results.
+                Regular financial disclosures, post-Daurah reconciliations, and independent Shariah
+                oversight—with zero estimated figures.
               </p>
               <motion.button
                 whileHover={{ y: -2 }}
@@ -661,10 +641,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                 Inside the Gatherings of Sacred Knowledge
               </h2>
               <p className="text-[15px] sm:text-base text-[#334139] leading-relaxed font-medium">
-                Authentic archival moments from Daurat Al-Hadeeth sittings—senior scholars teaching
-                from classical texts, diligent reciters, and hundreds of{' '}
-                <em className="italic text-[#141D18]">Talabatul &rsquo;Ilm</em> seated in focused
-                pursuit of Prophetic scholarship.
+                Candid moments from Daurat Al-Hadeeth gatherings across Northern Nigeria.
               </p>
             </div>
 
@@ -788,16 +765,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                     </div>
                   </div>
 
-                  <p className="text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1.5">
-                    Complete Exhibition
-                  </p>
-                  <h3 className="text-lg font-bold text-[#FFFFFF] leading-snug tracking-[-0.015em] mb-1.5">
-                    View All {galleryItems.length} Archival Photographs
+                  <h3 className="text-lg font-bold text-[#FFFFFF] leading-snug tracking-[-0.015em]">
+                    View All {galleryItems.length} Photographs
                   </h3>
-                  <p className="text-xs text-[#E8DFC8] leading-relaxed">
-                    Browse by theme and inspect full-resolution plates of scholars and students in
-                    session.
-                  </p>
                 </div>
 
                 <div className="relative z-10 pt-4 mt-4 border-t border-[#FAF8F1]/20 flex items-center justify-between text-xs font-bold text-[#F0D594] group-hover:text-[#FFFFFF] transition-colors">

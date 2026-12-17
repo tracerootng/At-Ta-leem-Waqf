@@ -96,14 +96,11 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onNavigate }) => {
               <p className="text-xs font-mono font-bold uppercase tracking-[0.18em] text-[#F0D594] mb-4">
                 Visual Archive · Daurat Al-Hadeeth
               </p>
-              <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-[#FFFFFF] leading-[1.06] tracking-[-0.03em] mb-6">
+              <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-bold text-[#FFFFFF] leading-[1.06] tracking-[-0.03em] mb-4">
                 Moments of Sacred Scholarship in Session
               </h1>
-              <p className="text-base sm:text-lg text-[#F3EFE4] font-medium leading-relaxed max-w-2xl">
-                Candid documentary photographs capturing the living tradition of Daurat Al-Hadeeth
-                assemblies—senior scholars teaching from canonical volumes, dedicated reciters, and
-                hundreds of <em className="italic text-[#FFFFFF]">Talabatul &rsquo;Ilm</em> gathered
-                in attentive pursuit of Prophetic knowledge.
+              <p className="text-base sm:text-lg text-[#F3EFE4] font-medium leading-relaxed max-w-xl">
+                Documentary photographs from Daurat Al-Hadeeth gatherings across Northern Nigeria.
               </p>
             </div>
 
@@ -452,9 +449,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onNavigate }) => {
                     Help Equip Future Daurat Al-Hadeeth Gatherings
                   </h2>
                   <p className="text-[15px] sm:text-base text-[#F3EFE4] font-medium leading-relaxed max-w-2xl">
-                    Every photograph in this archive reflects scholars, venue preparation, printed
-                    Hadith volumes, audio archiving, and devoted students of knowledge. Your
-                    contribution sustains both immediate gatherings and the perpetual Waqf corpus.
+                    Your contribution sustains Daurat Al-Hadeeth gatherings, printed Hadith
+                    volumes, and the perpetual Waqf corpus.
                   </p>
                 </div>
 

@@ -19,22 +19,20 @@ const PRESET_DATA: Record<
     label: 'General Contribution',
     waqfPercent: 60,
     immediatePercent: 40,
-    summary:
-      'Every general gift strengthens both windows simultaneously: 60% builds the inviolable Perpetual Waqf Corpus while 40% funds active termly scholarship needs.',
+    summary: '60% builds the Perpetual Waqf Corpus; 40% funds immediate termly scholarship needs.',
   },
   'dedicated-waqf': {
     label: 'Dedicated Waqf Pledge',
     waqfPercent: 100,
     immediatePercent: 0,
     summary:
-      '100% of a Dedicated Waqf Pledge is ring-fenced into the Perpetual Waqf Corpus. Principal is preserved permanently under Fiqh al-Waqf; only eligible returns are disbursed.',
+      '100% is ring-fenced in the Perpetual Waqf Corpus; only eligible returns are disbursed.',
   },
   'direct-daurah': {
     label: 'Direct Daurah Donation',
     waqfPercent: 0,
     immediatePercent: 100,
-    summary:
-      '100% of a Direct Daurah Donation flows immediately into upcoming Daurat Al-Hadeeth gatherings, subsidized classical texts, scholar hospitality, and student welfare.',
+    summary: '100% funds upcoming Daurah gatherings, book subsidies, and student welfare.',
   },
 };
 
@@ -267,10 +265,8 @@ export const FinancialModelInfographic: React.FC = () => {
               60% of General Contributions + 100% of Dedicated Waqf Pledges
             </p>
             <p className="text-[15px] text-[#F3EFE4] leading-relaxed">
-              The Waqf principal is permanently preserved and never consumed for routine operational
-              costs. Capital is placed exclusively in ethical, Shariah-compliant investments
-              reviewed by the Shariah Advisory Council, with eligible net returns sustaining
-              scholarly activities across generations.
+              Principal is permanently preserved and placed in Shariah-compliant investments; only
+              eligible net returns fund scholarship.
             </p>
           </div>
           <p className="relative z-10 mt-6 pt-4 border-t border-[#FAF8F1]/20 text-xs font-semibold text-[#F0D594]">
@@ -294,9 +290,8 @@ export const FinancialModelInfographic: React.FC = () => {
               40% of General Contributions + 100% of Direct Daurah Donations
             </p>
             <p className="text-[15px] text-[#334139] leading-relaxed">
-              Deploys promptly to meet urgent scholarly needs during termly Daurat Al-Hadeeth
-              gatherings—covering subsidized classical Hadith texts, indigent student book grants,
-              venue readiness, scholar hospitality, feeding, travel support, and audio archiving.
+              Deployed directly to Daurat Al-Hadeeth sessions—covering subsidized Hadith books,
+              student grants, venue readiness, and scholar hospitality.
             </p>
           </div>
           <p className="mt-6 pt-4 border-t border-[#D9D0B8] text-xs font-bold text-[#124B35]">

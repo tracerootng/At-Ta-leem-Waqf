@@ -163,28 +163,28 @@ export const CORE_VALUES: CoreValue[] = [
     arabicTransliteration: 'Fiduciary Integrity',
     englishTitle: 'Sacred Trust & Stewardship',
     description:
-      'Every contribution entrusted to the Foundation is guarded as a binding religious and institutional trust, governed by clear separation between endowment principal and operational funds.',
+      'Every contribution is guarded as a sacred trust with clear separation between endowment principal and operations.',
   },
   {
     term: "Khidmatul 'Ilm",
     arabicTransliteration: 'Service to Sacred Knowledge',
     englishTitle: 'Dedication to Prophetic Scholarship',
     description:
-      'All programmes exist to honour the transmission of authentic Hadith sciences, uphold scholars, and remove material barriers facing sincere students of knowledge.',
+      'Honouring Hadith transmission, supporting scholars, and removing material barriers for students of knowledge.',
   },
   {
     term: 'Istidamah',
     arabicTransliteration: 'Perpetual Continuity',
     englishTitle: 'Intergenerational Sustainability',
     description:
-      'Moving beyond fragile seasonal appeals toward an enduring Waqf architecture designed to sustain Islamic scholarship across Northern Nigeria for decades to come.',
+      'Building a lasting Waqf architecture that sustains Islamic scholarship across Northern Nigeria for generations.',
   },
   {
     term: 'Shaffafiyyah',
     arabicTransliteration: 'Open Accountability',
     englishTitle: 'Transparent Institutional Reporting',
     description:
-      'Commitment to disciplined financial reconciliations, public post-Daurah accounting, annual Waqf reviews, and independent Shariah advisory oversight.',
+      'Disciplined financial reconciliations, post-Daurah accounting, and independent Shariah advisory oversight.',
   },
 ];
 
@@ -195,29 +195,29 @@ export const PROGRAMME_PILLARS: ProgrammePillar[] = [
     title: 'Islamic Book Subsidy & Print Waqf',
     arabicSubtitle: 'Waqf al-Kutub & Literature Access',
     shortDescription:
-      'Ensuring authentic classical Hadith compilations and foundational scholarly texts remain within reach of every committed student.',
+      'Making authentic classical Hadith compilations affordable and accessible to committed students.',
     highlights: [
       'Subsidized classical Hadith books',
       'Free book grants for indigent students',
       'Waqf lending libraries',
     ],
     objectives: [
-      'Lower the financial barrier preventing Talabatul Ilm from owning reliable editions of classical Hadith texts studied at termly Daurah sessions.',
-      'Establish reusable Waqf lending book collections anchored at host mosques and study centres.',
-      'Preserve high-standard textual editions endorsed by participating Hadith instructors.',
+      'Reduce book costs for Talabatul Ilm attending termly Daurah sessions.',
+      'Establish reusable Waqf lending collections at host mosques.',
+      'Provide reliable textual editions endorsed by Hadith instructors.',
     ],
     activities: [
-      'Bulk procurement and targeted price subsidies for core Hadith curricula prior to each termly Daurat Al-Hadeeth.',
-      'Means-tested free book distributions coordinated with local teachers and State Daurah Liaison Committees.',
-      'Cataloguing, stamping, and stewardship of perpetual Waqf lending copies returned at the close of study circles.',
+      'Bulk procurement and price subsidies before each Daurat Al-Hadeeth.',
+      'Free book grants for indigent students via local liaison committees.',
+      'Cataloguing and stewardship of Waqf lending copies.',
     ],
     beneficiaries: [
-      'Indigent students of knowledge (Talabatul Ilm) across pilot Northern Nigerian states.',
-      'Host mosques and regular study circles requiring reference Hadith collections.',
-      'Visiting and resident teachers leading structured text-by-text commentary.',
+      'Indigent students of knowledge across pilot Northern states.',
+      'Host mosques and regular Hadith study circles.',
+      'Visiting and resident teachers leading textual commentary.',
     ],
     fundingAlignment:
-      'Supported through Immediate Termly Support (40% of General Waqf Contributions & 100% of Islamic Book Subsidy donations) alongside eligible Waqf returns.',
+      'Immediate Termly Support (40% of General Waqf & 100% of Book Subsidy donations) plus eligible Waqf returns.',
     donationCategoryId: 'book-subsidy',
   },
   {
@@ -226,7 +226,7 @@ export const PROGRAMME_PILLARS: ProgrammePillar[] = [
     title: 'Daurah Logistics & Venue Preparation',
     arabicSubtitle: 'Organisational Readiness for Daurat Al-Hadeeth',
     shortDescription:
-      'Providing dignified, well-equipped gatherings so scholars can teach without distraction and students can focus completely on sacred knowledge.',
+      'Equipping dignified Daurat Al-Hadeeth gatherings so scholars and students can focus on sacred knowledge.',
     highlights: [
       'Venue preparation and equipment',
       'Scholar accommodation and hospitality',
@@ -234,23 +234,23 @@ export const PROGRAMME_PILLARS: ProgrammePillar[] = [
       'Audio recording and archiving',
     ],
     objectives: [
-      'Standardise logistical readiness across host communities so termly Hadith gatherings operate smoothly and punctually.',
-      'Honour visiting and resident scholars with appropriate hospitality and quiet accommodation.',
-      'Preserve complete lesson recordings so lectures remain accessible to students unable to attend in person.',
+      'Standardise venue readiness across host communities.',
+      'Provide dignified hospitality and lodging for teaching scholars.',
+      'Record and archive Hadith lessons for broader access.',
     ],
     activities: [
-      'Venue preparation, seating mats, sound reinforcement systems, lighting, and crowd coordination.',
-      'Structured hospitality, lodging, and local transport arrangements for teaching scholars.',
-      'Coordinated meal provisions and essential travel stipends for visiting indigent students.',
-      'High-clarity audio capture, indexing, and long-term digital archiving of completed Hadith lessons.',
+      'Seating, sound systems, lighting, and venue coordination.',
+      'Lodging and local transport for visiting scholars.',
+      'Meal support and essential travel stipends for indigent students.',
+      'Audio capture, indexing, and digital archiving of sessions.',
     ],
     beneficiaries: [
-      'Host mosque committees and State Daurah Liaison Committees.',
-      'Teaching scholars delivering classical Hadith and foundational Islamic sciences.',
-      'Hundreds of residential and commuting students attending each Daurah session.',
+      'Host mosque and State Daurah Liaison Committees.',
+      'Teaching scholars delivering classical Hadith commentary.',
+      'Residential and commuting students attending each Daurah.',
     ],
     fundingAlignment:
-      'Funded primarily via Immediate Termly Support (100% of Direct Daurah Support, Student Welfare donations, and the 40% immediate share of General Contributions).',
+      'Immediate Termly Support (100% of Direct Daurah & Student Welfare donations, plus 40% of General Contributions).',
     donationCategoryId: 'direct-daurah',
   },
   {
@@ -259,28 +259,28 @@ export const PROGRAMME_PILLARS: ProgrammePillar[] = [
     title: 'Student & Philanthropic Contributions',
     arabicSubtitle: 'Inclusive Collective Participation',
     shortDescription:
-      'Cultivating a culture of shared ownership where students, alumni, families, and institutional benefactors participate according to their capacity.',
+      'Inviting students, alumni, families, and benefactors to participate at any capacity.',
     highlights: [
       'Open-amount donations',
       'Student and alumni contributions',
       'Philanthropic partnerships',
     ],
     objectives: [
-      'Democratise participation in Waqf building by removing minimum or maximum giving thresholds.',
-      'Encourage students and former Daurah attendees to become lifelong stewards of the knowledge they received.',
-      'Forge structured, transparent partnerships with community philanthropists and Muslim professionals.',
+      'Enable broad Waqf participation with no minimum or maximum threshold.',
+      'Encourage students and alumni to become lifelong stewards of learning.',
+      'Partner with community philanthropists and Muslim professionals.',
     ],
     activities: [
-      'Open-amount bank transfer channels via non-interest banking with clear contribution categorisation.',
-      'Alumni and student micro-endowment drives aligned with termly study calendars.',
-      'Dedicated philanthropic consultations for family endowments, book print sponsorships, and state pilot expansions.',
+      'Open-amount non-interest bank transfer channels.',
+      'Student and alumni endowment drives around termly sessions.',
+      'Consultations for family endowments and book print sponsorships.',
     ],
     beneficiaries: [
-      'The wider Muslim community seeking verified, Shariah-governed Sadaqah Jariyah pathways.',
-      'Current and future cohorts of Talabatul Ilm benefiting from broadened community ownership.',
+      'Community members seeking Shariah-governed Sadaqah Jariyah.',
+      'Current and future cohorts of Talabatul Ilm.',
     ],
     fundingAlignment:
-      'Feeds both funding windows according to donor designation: General Contributions follow the 60/40 split; Dedicated Waqf pledges enter the Perpetual Corpus at 100%.',
+      'General Contributions follow the 60/40 split; Dedicated Waqf pledges enter the Perpetual Corpus at 100%.',
     donationCategoryId: 'general-waqf',
   },
   {
@@ -289,28 +289,28 @@ export const PROGRAMME_PILLARS: ProgrammePillar[] = [
     title: 'Perpetual Waqf & Endowment',
     arabicSubtitle: 'Istidamah & Capital Preservation',
     shortDescription:
-      'Building an inviolable endowment corpus governed by Fiqh al-Waqf so future generations inherit an established institution of learning.',
+      'Preserving an inviolable endowment corpus under Fiqh al-Waqf for future generations.',
     highlights: [
       'Preservation of endowment capital',
       'Ethical, Shariah-compliant investments',
       'Sustainable funding for future generations',
     ],
     objectives: [
-      'Ring-fence and permanently preserve all Waqf corpus principal in strict accordance with classical Islamic endowment law.',
-      'Deploy preserved capital strictly into Shariah-compliant, ethical, low-risk income-generating assets reviewed by the Shariah Advisory Council.',
-      'Transition annual Daurah and book subsidy budgets from ad-hoc appeals toward predictable endowment yield.',
+      'Ring-fence all Waqf corpus principal under classical Islamic endowment law.',
+      'Invest strictly in ethical, Shariah-compliant income-generating assets.',
+      'Build predictable endowment yield to sustain annual Daurah budgets.',
     ],
     activities: [
-      'Strict ledger segregation of the Perpetual Waqf Corpus from immediate operational accounts.',
-      'Shariah screening, periodic fiduciary evaluation, and capital-preservation asset oversight.',
-      'Annual calculation and allocation of eligible net investment returns strictly to approved scholarship pillars.',
+      'Strict ledger separation between Waqf Corpus and operational accounts.',
+      'Shariah screening and periodic fiduciary asset reviews.',
+      'Annual allocation of eligible net returns to core scholarship pillars.',
     ],
     beneficiaries: [
-      'Generations of future Islamic scholars, teachers, and students across all 19 Northern Nigerian states.',
-      'Endowers (Waqifs) seeking lasting Sadaqah Jariyah governed with institutional longevity.',
+      'Future generations of scholars and students across Northern Nigeria.',
+      'Endowers (Waqifs) seeking lasting institutional Sadaqah Jariyah.',
     ],
     fundingAlignment:
-      'Capitalised by 100% of Dedicated Waqf Pledges and 60% of General Contributions; principal is never consumed for routine operational expenses.',
+      '100% of Dedicated Waqf Pledges and 60% of General Contributions; principal is never consumed.',
     donationCategoryId: 'dedicated-waqf',
   },
 ];
@@ -321,36 +321,32 @@ export const STRATEGIC_TARGETS: StrategicTarget[] = [
     metric: '1,500+',
     unit: 'Texts',
     horizon: 'Year 1 Target',
-    title: 'Inaugural Book Subsidy Target',
-    detail:
-      'Classical Hadith volumes targeted for subsidised distribution and indigent student grants during the first operational year.',
+    title: 'Inaugural Book Subsidy',
+    detail: 'Classical Hadith texts targeted for subsidies and indigent student grants in Year 1.',
   },
   {
     id: 'year-3-texts',
     metric: '5,000+',
     unit: 'Annual Texts',
     horizon: 'Year 3 Target',
-    title: 'Scaled Annual Print & Subsidy Reach',
-    detail:
-      'Projected annual volume of authentic Islamic texts made accessible as Waqf lending libraries and endowment returns mature.',
+    title: 'Scaled Annual Print Reach',
+    detail: 'Projected annual Hadith texts distributed as Waqf libraries and returns grow.',
   },
   {
     id: 'pilot-states',
     metric: '3',
     unit: 'Northern States',
-    horizon: 'Initial Pilot Phase',
-    title: 'Focused Pilot State Deployment',
-    detail:
-      'Initial pilot states targeted for structured Daurat Al-Hadeeth logistics, liaison committees, and book subsidy testing.',
+    horizon: 'Initial Pilot',
+    title: 'Pilot State Deployment',
+    detail: 'Initial Northern states for Daurah logistics, liaison committees, and book subsidies.',
   },
   {
     id: 'expansion-horizon',
     metric: '19',
     unit: 'Northern States',
     horizon: 'Long-Term Horizon',
-    title: 'Pan-Northern Scholarship Coverage',
-    detail:
-      'Phased institutional expansion towards supporting Hadith scholarship and students across all 19 Northern Nigerian states.',
+    title: 'Pan-Northern Coverage',
+    detail: 'Phased expansion to sustain Hadith scholarship across all 19 Northern Nigerian states.',
   },
 ];
 
@@ -361,11 +357,11 @@ export const GOVERNANCE_BODIES: GovernanceBody[] = [
     title: 'Board of Custodians (Nazirs)',
     subtitle: 'Fiduciary Stewardship & Board of Trustees',
     mandate:
-      'Serves as the supreme fiduciary guardian of At-Ta’leem Waqf Foundation, chaired by Sheikh Dr. Muhammad Kabir Umar Maru. The Board protects the inviolability of the Waqf principal and sets long-term institutional strategy.',
+      'Supreme fiduciary guardian of the Foundation, chaired by Sheikh Dr. Muhammad Kabir Umar Maru, protecting the Waqf principal and setting strategy.',
     responsibilities: [
-      'Safeguarding endowment assets and enforcing strict separation of Waqf corpus and operational windows.',
-      'Approving annual strategic budgets, pilot state expansions, and institutional policies.',
-      'Reviewing post-Daurah financial reconciliations and authorizing public annual Waqf disclosures.',
+      'Safeguard endowment principal and separate Waqf vs. operational funds.',
+      'Approve annual budgets, pilot expansions, and policies.',
+      'Review post-Daurah reconciliations and annual disclosures.',
     ],
   },
   {
@@ -374,24 +370,24 @@ export const GOVERNANCE_BODIES: GovernanceBody[] = [
     title: 'Shariah Advisory Council',
     subtitle: 'Jurisprudential Oversight (Fiqh al-Waqf)',
     mandate:
-      'Provides independent scholarly review to ensure every endowment instrument, investment vehicle, fund allocation rule, and beneficiary criterion adheres rigorously to authentic Islamic jurisprudence.',
+      'Independent scholarly review ensuring every investment, allocation rule, and beneficiary criterion adheres strictly to Fiqh al-Waqf.',
     responsibilities: [
-      'Certifying Shariah compliance of all ethical investment placements for the Perpetual Waqf Corpus.',
-      'Advising on donor stipulation compliance (Shart al-Waqif) between dedicated Waqf and direct Daurah funds.',
-      'Reviewing curriculum text selection and scholarly standards for book subsidies.',
+      'Certify Shariah compliance of Waqf investments.',
+      'Verify adherence to donor stipulations (Shart al-Waqif).',
+      'Advise on classical curriculum texts for book subsidies.',
     ],
   },
   {
     id: 'state-liaison-committees',
     index: '03',
     title: 'State Daurah Liaison Committees',
-    subtitle: 'Local Execution & Community Accountability',
+    subtitle: 'Local Execution & Accountability',
     mandate:
-      'Coordinates directly with host mosques, local Hadith scholars, and student communities across participating Northern states to ensure practical, dignified delivery on the ground.',
+      'Coordinates with host mosques, local scholars, and student communities across participating states for dignified local delivery.',
     responsibilities: [
-      'Verifying indigent student eligibility for free book grants and welfare assistance.',
-      'Managing local venue readiness, scholar hospitality, and audio archiving at each Daurah gathering.',
-      'Submitting itemized post-Daurah expenditure receipts and distribution logs for central reconciliation.',
+      'Verify indigent student eligibility for book grants and welfare.',
+      'Manage venue readiness, hospitality, and audio archiving.',
+      'Submit itemized receipts and distribution logs for reconciliation.',
     ],
   },
 ];
@@ -403,12 +399,12 @@ export const CHAIRMAN_PROFILE = {
   teachingBase: "Al-Uthaimin Juma'at Mosque, Gusau, Zamfara State",
   portrait: MEDIA_ASSETS.chairmanPortrait,
   shortSummary:
-    'A distinguished Nigerian Islamic scholar, educator, and public administrator renowned for his dedication to classical Hadith scholarship, institutional development, and community service. As Chairman of the Board of Trustees, he anchors the Foundation’s commitment to Amanah, Khidmatul ’Ilm, and Istidamah across Northern Nigeria.',
+    'A distinguished Nigerian Islamic scholar, educator, and public administrator anchoring the Foundation’s commitment to Amanah, Khidmatul ’Ilm, and Istidamah across Northern Nigeria.',
   overviewParagraph:
-    "Sheikh Dr. Muhammad Kabir Umar Maru is a distinguished Nigerian Islamic scholar, educator, and public administrator renowned for his dedication to classical Hadith scholarship, institutional development, and community service. As Chairman of the Board of Trustees of At-Ta'leem Waqf Foundation, he provides strategic leadership, scholarly oversight, and fiduciary guidance toward building a perpetual endowment that sustains termly Daurat Al-Hadeeth gatherings, subsidizes authentic Islamic literature, and supports students of knowledge (Talabatul 'Ilm) across Northern Nigeria.",
+    "Sheikh Dr. Muhammad Kabir Umar Maru is a distinguished Nigerian Islamic scholar, educator, and public administrator. As Chairman of the Board of Trustees, he leads the Foundation's strategic governance and scholarly oversight—building a perpetual Waqf that sustains Daurat Al-Hadeeth gatherings, book subsidies, and student welfare across Northern Nigeria.",
   scholarlyLeadership: [
-    "Rooted in the Ahlus-Sunnah tradition, Sheikh Dr. Maru has spent decades teaching classical Islamic sciences, with a particular emphasis on Hadith, Qur'anic exegesis (Tafsir), jurisprudence (Fiqh), and Islamic creed (Aqeedah). From his primary teaching base at Al-Uthaimin Juma'at Mosque in Gusau, Zamfara State, he conducts regular study circles, Friday sermons (Khutbah), and annual Ramadan Tafsir sessions.",
-    'His curriculum spans foundational texts such as Tafsir Ibn Kathir, Sahih Ibn Khuzaymah, Al-Adab Al-Mufrad, and Al-Aqeedah Al-Tahawiyyah—making deep, structured Islamic knowledge accessible to both aspiring students and the wider public through live gatherings and widely archived digital broadcasts.',
+    "Rooted in the Ahlus-Sunnah tradition, Sheikh Dr. Maru has spent decades teaching Hadith, Tafsir, Fiqh, and Aqeedah. From his primary base at Al-Uthaimin Juma'at Mosque in Gusau, Zamfara State, he leads regular study circles, Friday Khutbahs, and annual Ramadan Tafsir.",
+    'His lessons cover Tafsir Ibn Kathir, Sahih Ibn Khuzaymah, Al-Adab Al-Mufrad, and Al-Aqeedah Al-Tahawiyyah—reaching students in person and through archived broadcasts.',
   ],
   coreTexts: [
     'Tafsir Ibn Kathir',
@@ -417,30 +413,29 @@ export const CHAIRMAN_PROFILE = {
     'Al-Aqeedah Al-Tahawiyyah',
   ],
   publicServiceIntro:
-    'Alongside his scholarly work, Sheikh Dr. Maru brings extensive experience in public administration, institutional reform, and Shariah governance. His notable public and institutional appointments include:',
+    'Alongside his scholarly teaching, Sheikh Dr. Maru brings extensive experience in public administration and Shariah governance:',
   publicAppointments: [
     {
       title: "Chairman, Zamfara State Shari'ah Research and Development Commission",
       period: '2019–2023',
       detail:
-        'Led research, policy advisory, and institutional initiatives focused on Islamic legal scholarship and community development.',
+        'Led Islamic legal research, policy advisory, and community development initiatives.',
     },
     {
       title: 'Chairman, Committee for the Establishment of an Islamic University in Zamfara State',
       period: 'Institutional Appointment',
       detail:
-        'Appointed to spearhead the structural and academic planning for higher Islamic education in the state.',
+        'Spearheaded structural and academic planning for higher Islamic education in the state.',
     },
     {
       title: 'Public & Community Advisory Roles',
       period: 'Regional Service',
       detail:
-        'Served on standing committees for the Zamfara State Hajj Commission and contributed to public accountability and social welfare initiatives across the region.',
+        'Served on Zamfara State Hajj Commission standing committees and regional accountability initiatives.',
     },
   ],
   foundationRole: [
-    "In his capacity as Chairman of the Board of Trustees, Sheikh Dr. Maru anchors the Foundation's commitment to Amanah (fiduciary integrity), Khidmatul 'Ilm (service to sacred knowledge), and Istidamah (perpetual continuity).",
-    'His dual background in classical Hadith instruction and institutional governance ensures that the Foundation remains faithfully aligned with authentic Islamic endowment principles (Fiqh al-Waqf) while delivering measurable, long-term support to Hadith teachers, host communities, and indigent students across Northern Nigeria.',
+    "As Chairman of the Board of Trustees, Sheikh Dr. Maru upholds Amanah (fiduciary integrity), Khidmatul 'Ilm (service to knowledge), and Istidamah (perpetual continuity), keeping all Foundation programmes aligned with Fiqh al-Waqf.",
   ],
 };
 
@@ -454,7 +449,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'published-charter',
     statusLabel: 'Published Policy PDF',
     summary:
-      'Establishes the binding 60/40 allocation rule for General Contributions, 100% ring-fencing for Dedicated Waqf pledges, and 100% direct deployment for Direct Daurah donations.',
+      'Establishes the 60/40 General Contribution split, 100% Waqf ring-fencing, and 100% Direct Daurah deployment.',
     pdfBody: [
       '1. PURPOSE OF THIS POLICY',
       'At-Ta’leem Waqf Foundation operates a strict dual-window financial structure designed to protect perpetual endowment capital while meeting urgent termly scholarship needs.',
@@ -477,7 +472,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'published-charter',
     statusLabel: 'Published Policy PDF',
     summary:
-      'Outlines the responsibilities of the Board of Custodians (Nazirs), Shariah Advisory Council, and annual public Waqf reporting commitments.',
+      'Outlines duties of the Board of Custodians, Shariah Advisory Council, and annual reporting commitments.',
     pdfBody: [
       '1. FIDUCIARY STEWARDSHIP (AMANAH)',
       'The Board of Custodians (Nazirs), chaired by Sheikh Dr. Muhammad Kabir Umar Maru, bears fiduciary duty over the preservation and lawful administration of endowment assets.',
@@ -498,7 +493,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'published-charter',
     statusLabel: 'Published Policy PDF',
     summary:
-      'Defines itemized receipt verification, liaison committee sign-off, and post-gathering financial disclosure procedures following every Daurat Al-Hadeeth.',
+      'Defines receipt verification, liaison committee sign-off, and post-gathering disclosure procedures.',
     pdfBody: [
       '1. POST-DAURAH ACCOUNTABILITY',
       'Following each supported Daurat Al-Hadeeth session, the respective State Daurah Liaison Committee compiles itemized documentation covering venue preparation, scholar hospitality, student feeding, travel support, and audio archiving.',
@@ -516,7 +511,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'forthcoming',
     statusLabel: 'Forthcoming · Year 1 Close',
     summary:
-      'To be published upon completion and independent reconciliation of the Foundation’s inaugural operational year. No unaudited or estimated figures are displayed in advance.',
+      'To be published upon completion and independent reconciliation of Year 1 operations.',
   },
   {
     id: 'forthcoming-annual-waqf',
@@ -527,7 +522,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'forthcoming',
     statusLabel: 'Forthcoming · Year 1 Close',
     summary:
-      'Will document verified Waqf capital accumulated, Shariah compliance certification, and capital preservation status for the inaugural endowment period.',
+      'Will record verified Waqf capital accumulated and Shariah compliance certification for Year 1.',
   },
   {
     id: 'forthcoming-daurah-exp',
@@ -538,7 +533,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'forthcoming',
     statusLabel: 'Forthcoming · Post-Daurah',
     summary:
-      'Itemized post-Daurah reconciliation report to be published following completion of the inaugural pilot Daurah sessions across the 3 target Northern states.',
+      'Itemized reconciliation report to be published following completion of the 3-state pilot Daurah sessions.',
   },
   {
     id: 'forthcoming-book-subsidy',
@@ -549,7 +544,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'forthcoming',
     statusLabel: 'Forthcoming · Post-Distribution',
     summary:
-      'Will record verified titles procured, subsidies applied, indigent student grants issued, and Waqf lending library inventories against the Year 1 target of 1,500+ texts.',
+      'Will record texts procured, subsidies applied, student grants issued, and Waqf lending inventories.',
   },
   {
     id: 'forthcoming-endowment-update',
@@ -560,7 +555,7 @@ export const TRANSPARENCY_DOCUMENTS: TransparencyDocument[] = [
     status: 'forthcoming',
     statusLabel: 'Forthcoming · Following Deployment',
     summary:
-      'Periodic briefing from the Board of Custodians and Shariah Advisory Council once endowment corpus capital is formally deployed into approved Shariah-compliant vehicles.',
+      'Periodic update from the Board and Shariah Advisory Council once corpus capital is deployed.',
   },
 ];
 

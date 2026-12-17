@@ -98,8 +98,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
             Contact At-Ta&rsquo;leem Waqf Foundation
           </h1>
           <p className="text-base sm:text-lg text-[#E8DFC8] leading-relaxed max-w-2xl">
-            Reach out regarding Waqf endowment pledges, philanthropic partnerships, State Daurah
-            Liaison coordination, or transfer confirmation inquiries.
+            Reach out for Waqf pledges, partnerships, or Daurah coordination.
           </p>
         </div>
       </section>
@@ -154,8 +153,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                         Send a Direct Message
                       </h2>
                       <p className="text-sm text-[#334139]">
-                        All fields marked with * are required. For bank transfer confirmations, you
-                        may include your transfer date and narration in your message.
+                        Fields marked with * are required.
                       </p>
                     </div>
 
@@ -297,13 +295,9 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                 <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#176B4D] font-semibold mb-2">
                   Foundation Secretariat
                 </p>
-                <h2 className="text-2xl font-semibold text-[#124B35] tracking-[-0.02em] mb-3">
+                <h2 className="text-2xl font-semibold text-[#124B35] tracking-[-0.02em] pb-5 mb-5 border-b border-[#E2DAC6]">
                   Official Contact Directory
                 </h2>
-                <p className="text-xs text-[#334139] leading-relaxed pb-5 mb-5 border-b border-[#E2DAC6]">
-                  Official contact fields below are structured administrative placeholders ready to
-                  be populated directly by the Foundation&rsquo;s Secretariat.
-                </p>
 
                 <dl className="divide-y divide-[#E2DAC6] text-sm">
                   <div className="py-3.5">

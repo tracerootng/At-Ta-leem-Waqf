@@ -49,9 +49,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               generations.&rdquo;
             </p>
             <p className="text-[15px] text-[#F3EFE4] leading-relaxed max-w-md">
-              Dedicated to making authentic Hadith literature accessible, supporting termly Daurat
-              Al-Hadeeth gatherings, and empowering students of knowledge (Talabatul &rsquo;Ilm)
-              across Northern Nigeria.
+              Making authentic Hadith literature accessible and supporting Daurat Al-Hadeeth
+              gatherings across Northern Nigeria.
             </p>
           </div>
 

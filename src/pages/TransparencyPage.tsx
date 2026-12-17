@@ -72,8 +72,7 @@ export const TransparencyPage: React.FC<TransparencyPageProps> = ({ onNavigate }
             Transparency, Reconciliations &amp; Endowment Reporting
           </h1>
           <p className="text-base sm:text-lg text-[#E8DFC8] leading-relaxed max-w-2xl">
-            Every Naira entrusted to At-Ta&rsquo;leem Waqf Foundation is governed by Amanah. Access
-            our published governance policy PDFs alongside our formal public reporting schedule.
+            Published governance policy PDFs and our public reporting schedule.
           </p>
         </div>
       </section>
@@ -84,12 +83,10 @@ export const TransparencyPage: React.FC<TransparencyPageProps> = ({ onNavigate }
           <ShieldCheck className="w-5 h-5 text-[#124B35] shrink-0" aria-hidden="true" />
           <p className="text-sm text-[#1C2520] leading-relaxed">
             <strong className="font-semibold text-[#124B35]">
-              Commitment to Authentic Disclosure:
+              Authentic Disclosure:
             </strong>{' '}
-            At-Ta&rsquo;leem Waqf Foundation does not publish placeholder donation totals, estimated
-            audit balances, or fabricated financial statements. Audited financial reports,
-            post-Daurah reconciliations, and book distribution registers will be published as
-            verified PDF documents upon completion of each inaugural operational cycle.
+            No placeholder totals or estimated balances are shown. Verified reports are published
+            after each operational cycle closes.
           </p>
         </div>
       </section>
@@ -202,19 +199,19 @@ export const TransparencyPage: React.FC<TransparencyPageProps> = ({ onNavigate }
                 index: 'Control 01',
                 title: 'Segregated Fund Tracking',
                 detail:
-                  'Dedicated Waqf pledges and the 60% perpetual allocation of General Contributions are recorded separately from immediate termly expenditure accounts so endowment capital is never eroded.',
+                  'Waqf Corpus pledges and 60% perpetual allocations are recorded separately from immediate termly expenses.',
               },
               {
                 index: 'Control 02',
                 title: 'Post-Daurah Vouching',
                 detail:
-                  'State Daurah Liaison Committees submit itemized expenditure receipts and student book distribution registers after each gathering for reconciliation prior to publication.',
+                  'State Liaison Committees submit itemized receipts and distribution logs after each gathering.',
               },
               {
                 index: 'Control 03',
                 title: 'Shariah Advisory Certification',
                 detail:
-                  'Annual Waqf reviews include formal jurisprudential confirmation from the Shariah Advisory Council verifying strict compliance with Fiqh al-Waqf and donor stipulations.',
+                  'Annual reviews include formal Shariah Advisory Council verification of Fiqh al-Waqf compliance.',
               },
             ].map((item) => (
               <StaggerItem key={item.index}>

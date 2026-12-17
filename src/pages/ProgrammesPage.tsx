@@ -48,8 +48,7 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
             Four Pillars Sustaining Hadith Scholarship
           </h1>
           <p className="text-base sm:text-lg text-[#E8DFC8] leading-relaxed max-w-2xl">
-            Every programme is designed to reinforce classical textual learning, strengthen host
-            communities during Daurat Al-Hadeeth gatherings, and build perpetual Waqf self-reliance.
+            Supporting Hadith books, Daurat Al-Hadeeth logistics, and perpetual Waqf capital.
           </p>
         </div>
       </section>
@@ -87,8 +86,7 @@ export const ProgrammesPage: React.FC<ProgrammesPageProps> = ({ onNavigate }) =>
                 Detailed Programme Specifications
               </h2>
               <p className="text-sm text-[#334139] mt-1">
-                Filter by pillar to review objectives, core activities, intended beneficiaries, and
-                funding alignment.
+                Filter by pillar to view objectives, activities, and beneficiaries.
               </p>
             </div>
 

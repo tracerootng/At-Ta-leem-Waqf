@@ -41,9 +41,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             An Enduring Waqf Architecture for Prophetic Scholarship
           </h1>
           <p className="text-base sm:text-lg text-[#E8DFC8] leading-relaxed max-w-2xl">
-            At-Ta&rsquo;leem Waqf Foundation was conceived to anchor classical Hadith learning and
-            Daurat Al-Hadeeth gatherings across Northern Nigeria on permanent, Shariah-governed
-            institutional footing.
+            Anchored on permanent, Shariah-governed Waqf footing across Northern Nigeria.
           </p>
         </div>
       </section>
@@ -62,24 +60,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
 
               <div className="space-y-5 text-[15px] sm:text-base text-[#1C2520] leading-[1.8] max-w-prose">
                 <p>
-                  Across Northern Nigeria, termly Daurat Al-Hadeeth sessions have long served as
-                  vital wellsprings of authentic Islamic instruction—uniting senior scholars,
-                  mosque communities, and devoted Talabatul &rsquo;Ilm around classical Hadith
-                  compilations. Yet year after year, host communities face recurring logistical
-                  strain, rising book costs, and urgent student welfare gaps met largely through
-                  ad-hoc seasonal appeals.
+                  Termly Daurat Al-Hadeeth sessions across Northern Nigeria unite scholars and{' '}
+                  Talabatul &rsquo;Ilm around classical Hadith texts, yet communities often face
+                  recurring venue costs, rising book prices, and student welfare gaps.
                 </p>
                 <p className="text-[#334139]">
-                  At-Ta&rsquo;leem Waqf Foundation responds to this structural challenge by reviving
-                  the classical Islamic institution of Waqf (perpetual charitable endowment). Rather
-                  than consuming every donation in a single season, the Foundation systematically
-                  preserves endowment principal under authentic Fiqh al-Waqf while maintaining an
-                  active immediate window for pressing termly scholarship needs.
-                </p>
-                <p className="text-[#334139]">
-                  Our institutional identity is non-partisan, scholarly, and fiduciary: we exist
-                  exclusively to honour sacred knowledge, widen access to authentic Hadith texts,
-                  and uphold transparent accountability before Allah and the Muslim community.
+                  At-Ta&rsquo;leem Waqf Foundation replaces ad-hoc seasonal appeals with perpetual
+                  Waqf stewardship—preserving endowment principal under Fiqh al-Waqf while funding
+                  immediate termly scholarship needs with open accountability.
                 </p>
               </div>
             </Reveal>
@@ -113,9 +101,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                   Knowledge Preserved for Every Generation
                 </h2>
                 <p className="text-[15px] text-[#334139] leading-relaxed">
-                  A self-sustaining Islamic endowment institution supporting authentic Hadith
-                  scholarship, well-resourced Daurat Al-Hadeeth gatherings, and dignified access to
-                  classical Islamic literature across all 19 Northern Nigerian states.
+                  A self-sustaining Islamic endowment supporting Hadith scholarship and Daurat
+                  Al-Hadeeth gatherings across all 19 Northern Nigerian states.
                 </p>
               </div>
             </StaggerItem>
@@ -133,10 +120,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                   Structured Support Rooted in Fiqh al-Waqf
                 </h2>
                 <p className="text-[15px] text-[#334139] leading-relaxed">
-                  To mobilize inclusive open-amount contributions and dedicated Waqf pledges,
-                  preserve endowment principal in Shariah-compliant vehicles, and deploy eligible
-                  returns and direct support toward book subsidies, venue readiness, and student
-                  welfare with full public accountability.
+                  Preserve Waqf principal in Shariah-compliant vehicles while funding book subsidies,
+                  venue readiness, and student welfare.
                 </p>
               </div>
             </StaggerItem>
@@ -239,8 +224,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
               Governance Structure
             </h2>
             <p className="text-base text-[#334139] leading-relaxed">
-              At-Ta&rsquo;leem Waqf Foundation operates through three distinct governance organs
-              that separate fiduciary custody, Shariah jurisprudence, and local Daurah execution.
+              Three governance organs separating fiduciary custody, Shariah oversight, and local
+              execution.
             </p>
           </Reveal>
 
