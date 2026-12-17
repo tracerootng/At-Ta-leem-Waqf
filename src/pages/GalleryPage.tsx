@@ -237,35 +237,9 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onNavigate }) => {
                     referrerPolicy="no-referrer"
                     className={`w-full h-full object-cover ${filteredItems[0].focalClass} transition-transform duration-500 ease-out group-hover:scale-[1.03]`}
                   />
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-waqf-photo-scrim opacity-90"
-                  />
-                  <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                    <span className="px-2.5 py-1 rounded-lg bg-[#072017]/90 border border-[#C5A15B]/45 font-mono text-xs font-bold text-[#F0D594] tabular-nums">
-                      {filteredItems[0].plateNumber}
-                    </span>
-                    <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/85 border border-[#C5A15B]/40 text-[#FFFFFF] group-hover:bg-[#124B35] transition-colors">
-                      <Maximize2 className="w-4 h-4" />
-                    </span>
-                  </div>
-                  {(filteredItems[0].title || filteredItems[0].caption) && (
-                    <div className="absolute bottom-0 inset-x-0 p-5 sm:p-7">
-                      <p className="text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1.5">
-                        {filteredItems[0].plateNumber} · {filteredItems[0].category}
-                      </p>
-                      {filteredItems[0].title && (
-                        <h2 className="text-xl sm:text-2xl font-bold text-[#FFFFFF] tracking-[-0.02em] mb-1.5">
-                          {filteredItems[0].title}
-                        </h2>
-                      )}
-                      {filteredItems[0].caption && (
-                        <p className="text-xs sm:text-sm text-[#F3EFE4] leading-relaxed max-w-2xl line-clamp-2">
-                          {filteredItems[0].caption}
-                        </p>
-                      )}
-                    </div>
-                  )}
+                  <span className="absolute top-4 right-4 inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/75 border border-[#C5A15B]/40 text-[#FFFFFF] opacity-0 group-hover:opacity-100 transition-opacity">
+                    <Maximize2 className="w-4 h-4" />
+                  </span>
                 </button>
               </motion.article>
 
@@ -288,35 +262,9 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onNavigate }) => {
                     referrerPolicy="no-referrer"
                     className={`w-full h-full object-cover ${filteredItems[1].focalClass} transition-transform duration-500 ease-out group-hover:scale-[1.03]`}
                   />
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-waqf-photo-scrim opacity-90"
-                  />
-                  <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                    <span className="px-2.5 py-1 rounded-lg bg-[#072017]/90 border border-[#C5A15B]/45 font-mono text-xs font-bold text-[#F0D594] tabular-nums">
-                      {filteredItems[1].plateNumber}
-                    </span>
-                    <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/85 border border-[#C5A15B]/40 text-[#FFFFFF] group-hover:bg-[#124B35] transition-colors">
-                      <Maximize2 className="w-4 h-4" />
-                    </span>
-                  </div>
-                  {(filteredItems[1].title || filteredItems[1].caption) && (
-                    <div className="absolute bottom-0 inset-x-0 p-5 sm:p-6">
-                      <p className="text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1.5">
-                        {filteredItems[1].plateNumber} · {filteredItems[1].category}
-                      </p>
-                      {filteredItems[1].title && (
-                        <h2 className="text-lg sm:text-xl font-bold text-[#FFFFFF] tracking-[-0.02em] mb-1.5">
-                          {filteredItems[1].title}
-                        </h2>
-                      )}
-                      {filteredItems[1].caption && (
-                        <p className="text-xs sm:text-sm text-[#F3EFE4] leading-relaxed line-clamp-2">
-                          {filteredItems[1].caption}
-                        </p>
-                      )}
-                    </div>
-                  )}
+                  <span className="absolute top-4 right-4 inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/75 border border-[#C5A15B]/40 text-[#FFFFFF] opacity-0 group-hover:opacity-100 transition-opacity">
+                    <Maximize2 className="w-4 h-4" />
+                  </span>
                 </button>
               </motion.article>
             </div>
@@ -354,18 +302,13 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({ onNavigate }) => {
                         referrerPolicy="no-referrer"
                         className={`w-full h-full object-cover ${item.focalClass} transition-transform duration-500 ease-out group-hover:scale-[1.04]`}
                       />
-                      <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between">
-                        <span className="px-2.5 py-1 rounded-lg bg-[#072017]/90 border border-[#C5A15B]/45 font-mono text-[11px] font-bold text-[#F0D594] tabular-nums">
-                          {item.plateNumber}
-                        </span>
-                        <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/85 border border-[#C5A15B]/40 text-[#FFFFFF] opacity-90 group-hover:opacity-100 group-hover:bg-[#124B35] transition-all">
-                          <Maximize2 className="w-4 h-4" />
-                        </span>
-                      </div>
+                      <span className="absolute top-3.5 right-3.5 inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/75 border border-[#C5A15B]/40 text-[#FFFFFF] opacity-0 group-hover:opacity-100 transition-opacity">
+                        <Maximize2 className="w-4 h-4" />
+                      </span>
                     </button>
 
-                    {/* Show editorial caption ONLY when a title/caption exists OR when Manage Captions mode is enabled */}
-                    {(hasText || manageMode || isEditingThis) && (
+                    {/* Show caption editor ONLY when Manage Captions mode is enabled */}
+                    {(manageMode || isEditingThis) && (
                       <div className="p-5 sm:p-6 flex flex-col justify-between">
                         {isEditingThis ? (
                           <form

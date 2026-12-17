@@ -97,7 +97,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
 
   const featuredGallery = galleryItems.slice(0, 5);
   const remainingGallery = galleryItems.slice(5);
-  const activeHeroSlide = heroSlides[heroSlideIndex] ?? galleryItems[0];
 
   const handleSaveCaption = (itemId: string, title: string, caption: string) => {
     const updated = saveCaptionOverride(itemId, title, caption);
@@ -124,11 +123,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
 
   return (
     <div className="bg-[#FAF8F1] text-[#141D18]">
-      {/* HIGH-IMPACT INSTITUTIONAL HERO WITH AUTO-SLIDING GALLERY BACKDROP */}
+      {/* CLEAN PHOTOGRAPHIC HERO WITH AUTO-SLIDING GALLERY BACKDROP */}
       <section
         onMouseEnter={() => setIsHeroPaused(true)}
         onMouseLeave={() => setIsHeroPaused(false)}
-        className="relative bg-[#0B3021] text-[#FFFFFF] overflow-hidden border-b border-[#C5A15B]/40 min-h-[540px] sm:min-h-[600px] lg:min-h-[670px] flex flex-col justify-between"
+        className="relative bg-[#0B3021] text-[#FFFFFF] overflow-hidden border-b border-[#C5A15B]/40 min-h-[460px] sm:min-h-[560px] lg:min-h-[640px] flex flex-col justify-end"
       >
         {/* Auto-Sliding Archival Gallery Photography Backdrop (Preloaded Crossfade Stack) */}
         <div aria-hidden="true" className="absolute inset-0 pointer-events-none overflow-hidden">
@@ -153,160 +152,78 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             );
           })}
 
-          {/* Single Directional sRGB Emerald Scrim: Crisp Contrast on Left, Vivid Photos on Right */}
-          <div className="absolute inset-0 bg-waqf-hero-scrim" />
+          {/* Subtle bottom-only gradient so hero photographs remain bright and clearly visible */}
           <div
             className="absolute inset-0"
             style={{
               background:
-                'radial-gradient(ellipse 52% 46% at 80% 24%, rgba(223, 194, 133, 0.14), transparent 68%)',
+                'linear-gradient(180deg, rgba(6, 26, 18, 0) 52%, rgba(6, 26, 18, 0.72) 100%)',
             }}
           />
-          <div className="absolute inset-0 bg-islamic-lattice-dark opacity-35" />
         </div>
 
-        {/* Main Hero Content */}
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12 sm:pt-24 sm:pb-16 lg:pt-28 lg:pb-16 flex-1 flex items-center">
-          <div className="max-w-3xl">
-            <motion.div
-              initial={prefersReduced ? false : { opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, ease: EDITORIAL_EASE }}
-              className="flex items-center gap-3 mb-5"
+        {/* Simple Title + Minimal Slide Controls */}
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-7 pt-24 sm:pb-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <motion.h1
+            initial={prefersReduced ? false : { opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, ease: EDITORIAL_EASE }}
+            className="text-2xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.1] tracking-[-0.03em] text-[#FFFFFF] drop-shadow-sm"
+          >
+            At-Ta&rsquo;leem Waqf Foundation
+          </motion.h1>
+
+          <div className="flex items-center justify-between sm:justify-end gap-4 shrink-0">
+            {/* Slide progress indicators */}
+            <div
+              className="flex items-center gap-1.5"
+              role="tablist"
+              aria-label="Hero background gallery slides"
             >
-              <WaqfEmblem className="w-5 h-5 text-[#F0D594] shrink-0" />
-              <p className="text-xs sm:text-sm font-bold tracking-[0.18em] uppercase text-[#F0D594]">
-                AT-TA&rsquo;LEEM WAQF FOUNDATION · NORTHERN NIGERIA
-              </p>
-            </motion.div>
-
-            <motion.h1
-              initial={prefersReduced ? false : { opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.08, ease: EDITORIAL_EASE }}
-              className="text-[2.35rem] sm:text-5xl lg:text-[4.15rem] font-bold leading-[1.05] tracking-[-0.035em] text-[#FFFFFF] mb-6"
-            >
-              Preserving Knowledge. Sustaining Scholarship.{' '}
-              <span className="text-[#F0D594]">Building a Lasting Legacy.</span>
-            </motion.h1>
-
-            <motion.p
-              initial={prefersReduced ? false : { opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.16, ease: EDITORIAL_EASE }}
-              className="text-base sm:text-lg lg:text-[1.18rem] text-[#F3EFE4] font-medium leading-relaxed max-w-2xl mb-10"
-            >
-              An enduring Islamic endowment dedicated to making authentic Hadith literature
-              accessible, supporting Daurat Al-Hadeeth gatherings, and empowering students of
-              knowledge across Northern Nigeria.
-            </motion.p>
-
-            <motion.div
-              initial={prefersReduced ? false : { opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.24, ease: EDITORIAL_EASE }}
-              className="flex flex-col sm:flex-row sm:items-center gap-3.5 sm:gap-4"
-            >
-              <motion.button
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.98 }}
-                type="button"
-                onClick={() => {
-                  haptic.medium();
-                  onNavigate('/donate');
-                }}
-                className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl text-sm sm:text-[15px] font-bold tracking-[-0.01em] bg-waqf-gradient-gold text-[#0A2B1D] shadow-lg shadow-black/25 transition-all duration-150 whitespace-nowrap shrink-0 min-h-[52px]"
-              >
-                <span>Donate Now</span>
-                <ArrowRight className="w-4 h-4" />
-              </motion.button>
-
-              <motion.button
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.98 }}
-                type="button"
-                onClick={() => {
-                  haptic.light();
-                  onNavigate('/about');
-                }}
-                className="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl text-sm sm:text-[15px] font-bold tracking-[-0.01em] bg-[#072017]/70 text-[#FFFFFF] border border-[#FFFFFF]/40 hover:border-[#F0D594] hover:bg-[#0B2E20]/85 transition-all duration-150 whitespace-nowrap shrink-0 min-h-[52px]"
-              >
-                <span>Explore Our Mission</span>
-              </motion.button>
-            </motion.div>
-          </div>
-        </div>
-
-        {/* Bottom Architectural Strip: Live Gallery Slide Controls */}
-        <div className="relative z-10 w-full border-t border-[#FAF8F1]/20 bg-[#072017]/75 backdrop-blur-sm">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="flex items-center gap-2.5 min-w-0">
-              <span className="font-mono text-xs font-bold text-[#F0D594] tabular-nums shrink-0">
-                {String(heroSlideIndex + 1).padStart(2, '0')} /{' '}
-                {String(heroSlides.length).padStart(2, '0')}
-              </span>
-              <span className="text-[#C5A15B]/50">·</span>
-              <button
-                type="button"
-                onClick={() => onNavigate('/gallery')}
-                className="text-xs font-bold uppercase tracking-[0.12em] text-[#E8DFC8] hover:text-[#F0D594] transition-colors truncate"
-              >
-                {activeHeroSlide.title ?? activeHeroSlide.category}
-              </button>
+              {heroSlides.map((slide, idx) => {
+                const isCurrent = idx === heroSlideIndex;
+                return (
+                  <button
+                    key={slide.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isCurrent}
+                    aria-label={`Show slide ${idx + 1}`}
+                    onClick={() => {
+                      haptic.selection();
+                      setHeroSlideIndex(idx);
+                    }}
+                    className="py-1.5 focus:outline-none group"
+                  >
+                    <span
+                      className={`block h-1.5 rounded-full transition-all duration-300 ${
+                        isCurrent
+                          ? 'w-8 bg-[#F0D594]'
+                          : 'w-2.5 bg-[#FAF8F1]/55 group-hover:bg-[#FAF8F1]/85'
+                      }`}
+                    />
+                  </button>
+                );
+              })}
             </div>
 
-            <div className="flex items-center justify-between sm:justify-end gap-4 shrink-0">
-              {/* Slide progress indicators */}
-              <div
-                className="flex items-center gap-1.5"
-                role="tablist"
-                aria-label="Hero background gallery slides"
+            <div className="flex items-center gap-1.5 shrink-0">
+              <button
+                type="button"
+                onClick={handlePrevSlide}
+                aria-label="Previous background photograph"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-[#C5A15B]/45 bg-[#0A2B1D]/75 hover:bg-[#124B35] text-[#FFFFFF] transition-colors"
               >
-                {heroSlides.map((slide, idx) => {
-                  const isCurrent = idx === heroSlideIndex;
-                  return (
-                    <button
-                      key={slide.id}
-                      type="button"
-                      role="tab"
-                      aria-selected={isCurrent}
-                      aria-label={`Show slide ${idx + 1}${slide.title ? `: ${slide.title}` : ''}`}
-                      onClick={() => {
-                        haptic.selection();
-                        setHeroSlideIndex(idx);
-                      }}
-                      className="py-1.5 focus:outline-none group"
-                    >
-                      <span
-                        className={`block h-1.5 rounded-full transition-all duration-300 ${
-                          isCurrent
-                            ? 'w-8 bg-[#F0D594]'
-                            : 'w-2.5 bg-[#FAF8F1]/35 group-hover:bg-[#FAF8F1]/70'
-                        }`}
-                      />
-                    </button>
-                  );
-                })}
-              </div>
-
-              <div className="flex items-center gap-1.5 shrink-0">
-                <button
-                  type="button"
-                  onClick={handlePrevSlide}
-                  aria-label="Previous background photograph"
-                  className="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-[#C5A15B]/40 bg-[#0A2B1D]/85 hover:bg-[#124B35] text-[#FFFFFF] transition-colors"
-                >
-                  <ChevronLeft className="w-4 h-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={handleNextSlide}
-                  aria-label="Next background photograph"
-                  className="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-[#C5A15B]/40 bg-[#0A2B1D]/85 hover:bg-[#124B35] text-[#FFFFFF] transition-colors"
-                >
-                  <ChevronRight className="w-4 h-4" />
-                </button>
-              </div>
+                <ChevronLeft className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                onClick={handleNextSlide}
+                aria-label="Next background photograph"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-[#C5A15B]/45 bg-[#0A2B1D]/75 hover:bg-[#124B35] text-[#FFFFFF] transition-colors"
+              >
+                <ChevronRight className="w-4 h-4" />
+              </button>
             </div>
           </div>
         </div>
@@ -783,37 +700,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   referrerPolicy="no-referrer"
                   className={`w-full h-full object-cover ${featuredGallery[0].focalClass} transition-transform duration-500 ease-out group-hover:scale-[1.03]`}
                 />
-                {(featuredGallery[0].title || featuredGallery[0].caption) && (
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-waqf-photo-scrim opacity-92"
-                  />
-                )}
-                <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                  <span className="px-2.5 py-1 rounded-lg bg-[#072017]/90 border border-[#C5A15B]/45 font-mono text-xs font-bold text-[#F0D594] tabular-nums">
-                    {featuredGallery[0].plateNumber}
-                  </span>
-                  <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/85 border border-[#C5A15B]/40 text-[#FFFFFF] group-hover:bg-[#124B35] transition-colors">
-                    <Maximize2 className="w-4 h-4" />
-                  </span>
-                </div>
-                {(featuredGallery[0].title || featuredGallery[0].caption) && (
-                  <div className="absolute bottom-0 inset-x-0 p-5 sm:p-7">
-                    <p className="text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1">
-                      {featuredGallery[0].plateNumber} · {featuredGallery[0].category}
-                    </p>
-                    {featuredGallery[0].title && (
-                      <h3 className="text-xl sm:text-2xl font-bold text-[#FFFFFF] tracking-[-0.02em] mb-1.5">
-                        {featuredGallery[0].title}
-                      </h3>
-                    )}
-                    {featuredGallery[0].caption && (
-                      <p className="text-xs sm:text-sm text-[#F3EFE4] leading-relaxed max-w-xl line-clamp-2">
-                        {featuredGallery[0].caption}
-                      </p>
-                    )}
-                  </div>
-                )}
+                <span className="absolute top-4 right-4 inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/75 border border-[#C5A15B]/40 text-[#FFFFFF] opacity-0 group-hover:opacity-100 transition-opacity">
+                  <Maximize2 className="w-4 h-4" />
+                </span>
               </button>
             </Reveal>
 
@@ -834,92 +723,38 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
                   referrerPolicy="no-referrer"
                   className={`w-full h-full object-cover ${featuredGallery[1].focalClass} transition-transform duration-500 ease-out group-hover:scale-[1.03]`}
                 />
-                {(featuredGallery[1].title || featuredGallery[1].caption) && (
-                  <div
-                    aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 bg-waqf-photo-scrim opacity-92"
-                  />
-                )}
-                <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
-                  <span className="px-2.5 py-1 rounded-lg bg-[#072017]/90 border border-[#C5A15B]/45 font-mono text-xs font-bold text-[#F0D594] tabular-nums">
-                    {featuredGallery[1].plateNumber}
-                  </span>
-                  <span className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/85 border border-[#C5A15B]/40 text-[#FFFFFF] group-hover:bg-[#124B35] transition-colors">
-                    <Maximize2 className="w-4 h-4" />
-                  </span>
-                </div>
-                {(featuredGallery[1].title || featuredGallery[1].caption) && (
-                  <div className="absolute bottom-0 inset-x-0 p-5 sm:p-6">
-                    <p className="text-[11px] font-mono font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1">
-                      {featuredGallery[1].plateNumber} · {featuredGallery[1].category}
-                    </p>
-                    {featuredGallery[1].title && (
-                      <h3 className="text-lg sm:text-xl font-bold text-[#FFFFFF] tracking-[-0.02em] mb-1.5">
-                        {featuredGallery[1].title}
-                      </h3>
-                    )}
-                    {featuredGallery[1].caption && (
-                      <p className="text-xs sm:text-sm text-[#F3EFE4] leading-relaxed line-clamp-2">
-                        {featuredGallery[1].caption}
-                      </p>
-                    )}
-                  </div>
-                )}
+                <span className="absolute top-4 right-4 inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#072017]/75 border border-[#C5A15B]/40 text-[#FFFFFF] opacity-0 group-hover:opacity-100 transition-opacity">
+                  <Maximize2 className="w-4 h-4" />
+                </span>
               </button>
             </Reveal>
           </div>
 
           {/* Row 2: 3 Curated Photos + Full Archive Portal Card */}
           <StaggerGrid className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {featuredGallery.slice(2, 5).map((item, idx) => {
-              const hasText = Boolean(item.title || item.caption);
-              return (
-                <StaggerItem key={item.id}>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      haptic.light();
-                      setLightboxIndex(idx + 2);
-                    }}
-                    aria-label={`View photograph ${item.plateNumber}`}
-                    className="group relative w-full h-full min-h-[255px] rounded-2xl overflow-hidden border border-[#D9D0B8] hover:border-[#C5A15B] shadow-institutional bg-[#0D3224] text-left flex flex-col justify-end focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A15B]"
-                  >
-                    <img
-                      src={item.src}
-                      alt={item.alt}
-                      referrerPolicy="no-referrer"
-                      className={`absolute inset-0 w-full h-full object-cover ${item.focalClass} transition-transform duration-500 ease-out group-hover:scale-[1.04]`}
-                    />
-                    {hasText && (
-                      <div
-                        aria-hidden="true"
-                        className="pointer-events-none absolute inset-0 bg-waqf-photo-scrim opacity-92"
-                      />
-                    )}
-                    <div className="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between z-10">
-                      <span className="px-2 py-0.5 rounded-md bg-[#072017]/90 border border-[#C5A15B]/45 font-mono text-[11px] font-bold text-[#F0D594] tabular-nums">
-                        {item.plateNumber}
-                      </span>
-                      <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#072017]/85 border border-[#C5A15B]/40 text-[#FFFFFF] group-hover:bg-[#124B35] transition-colors">
-                        <Maximize2 className="w-3.5 h-3.5" />
-                      </span>
-                    </div>
-                    {hasText && (
-                      <div className="relative z-10 p-4 sm:p-5">
-                        <p className="text-[10px] font-mono font-bold uppercase tracking-[0.14em] text-[#F0D594] mb-1">
-                          {item.plateNumber} · {item.category}
-                        </p>
-                        {item.title && (
-                          <h3 className="text-base font-bold text-[#FFFFFF] leading-snug tracking-[-0.015em]">
-                            {item.title}
-                          </h3>
-                        )}
-                      </div>
-                    )}
-                  </button>
-                </StaggerItem>
-              );
-            })}
+            {featuredGallery.slice(2, 5).map((item, idx) => (
+              <StaggerItem key={item.id}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    haptic.light();
+                    setLightboxIndex(idx + 2);
+                  }}
+                  aria-label={`View photograph ${item.plateNumber}`}
+                  className="group relative w-full h-full min-h-[255px] rounded-2xl overflow-hidden border border-[#D9D0B8] hover:border-[#C5A15B] shadow-institutional bg-[#0D3224] text-left block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A15B]"
+                >
+                  <img
+                    src={item.src}
+                    alt={item.alt}
+                    referrerPolicy="no-referrer"
+                    className={`absolute inset-0 w-full h-full object-cover ${item.focalClass} transition-transform duration-500 ease-out group-hover:scale-[1.04]`}
+                  />
+                  <span className="absolute top-3.5 right-3.5 z-10 inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#072017]/75 border border-[#C5A15B]/40 text-[#FFFFFF] opacity-0 group-hover:opacity-100 transition-opacity">
+                    <Maximize2 className="w-3.5 h-3.5" />
+                  </span>
+                </button>
+              </StaggerItem>
+            ))}
 
             {/* Curated Dark Emerald Archive Portal Card */}
             <StaggerItem>
